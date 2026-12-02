@@ -1,0 +1,194 @@
+acknowledged sweep-07:1
+acknowledged sweep-07:2
+acknowledged sweep-07:3
+acknowledged sweep-07:4
+acknowledged sweep-07:5
+acknowledged sweep-07:6
+acknowledged sweep-07:7
+acknowledged sweep-07:8
+acknowledged sweep-07:9
+acknowledged sweep-07:10
+acknowledged sweep-07:11
+acknowledged sweep-07:12
+acknowledged sweep-07:13
+acknowledged sweep-07:14
+acknowledged sweep-07:15
+acknowledged sweep-07:16
+acknowledged sweep-07:17
+acknowledged sweep-07:18
+acknowledged sweep-07:19
+acknowledged sweep-07:20
+acknowledged sweep-07:21
+acknowledged sweep-07:22
+acknowledged sweep-07:23
+acknowledged sweep-07:24
+acknowledged sweep-07:25
+acknowledged sweep-07:26
+acknowledged sweep-07:27
+acknowledged sweep-07:28
+acknowledged sweep-07:29
+acknowledged sweep-07:30
+acknowledged sweep-07:31
+acknowledged sweep-07:32
+acknowledged sweep-07:33
+acknowledged sweep-07:34
+acknowledged sweep-07:35
+acknowledged sweep-07:36
+acknowledged sweep-07:37
+acknowledged sweep-07:38
+acknowledged sweep-07:39
+acknowledged sweep-07:40
+acknowledged sweep-07:41
+acknowledged sweep-07:42
+acknowledged sweep-07:43
+acknowledged sweep-07:44
+acknowledged sweep-07:45
+acknowledged sweep-07:46
+acknowledged sweep-07:47
+acknowledged sweep-07:48
+acknowledged sweep-07:49
+acknowledged sweep-07:50
+acknowledged sweep-07:51
+acknowledged sweep-07:52
+acknowledged sweep-07:53
+acknowledged sweep-07:54
+acknowledged sweep-07:55
+acknowledged sweep-07:56
+acknowledged sweep-07:57
+acknowledged sweep-07:58
+acknowledged sweep-07:59
+acknowledged sweep-07:60
+acknowledged sweep-07:61
+acknowledged sweep-07:62
+acknowledged sweep-07:63
+acknowledged sweep-07:64
+acknowledged sweep-07:65
+acknowledged sweep-07:66
+acknowledged sweep-07:67
+acknowledged sweep-07:68
+acknowledged sweep-07:69
+acknowledged sweep-07:70
+acknowledged sweep-07:71
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection timeout expired
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: FATAL:  the database system is starting up
+connect failed; retrying sweep-07:72: connection failed: connection to server at "192.168.122.92", port 5432 failed: FATAL:  the database system is not yet accepting connections
+DETAIL:  Consistent recovery state has not been yet reached.
+acknowledged sweep-07:72
+acknowledged sweep-07:73
+acknowledged sweep-07:74
+acknowledged sweep-07:75
+acknowledged sweep-07:76
+acknowledged sweep-07:77
+acknowledged sweep-07:78
+acknowledged sweep-07:79
+acknowledged sweep-07:80
+acknowledged sweep-07:81
+acknowledged sweep-07:82
+acknowledged sweep-07:83
+acknowledged sweep-07:84
+acknowledged sweep-07:85
+acknowledged sweep-07:86
+acknowledged sweep-07:87
+acknowledged sweep-07:88
+acknowledged sweep-07:89
+acknowledged sweep-07:90
+acknowledged sweep-07:91
+acknowledged sweep-07:92
+acknowledged sweep-07:93
+acknowledged sweep-07:94
+acknowledged sweep-07:95
+acknowledged sweep-07:96
+acknowledged sweep-07:97
+acknowledged sweep-07:98
+acknowledged sweep-07:99
+acknowledged sweep-07:100
+acknowledged sweep-07:101
+acknowledged sweep-07:102
+acknowledged sweep-07:103
+acknowledged sweep-07:104
+acknowledged sweep-07:105
+acknowledged sweep-07:106
+acknowledged sweep-07:107
+acknowledged sweep-07:108
+acknowledged sweep-07:109
+acknowledged sweep-07:110
+acknowledged sweep-07:111
+acknowledged sweep-07:112
+acknowledged sweep-07:113
+acknowledged sweep-07:114
+acknowledged sweep-07:115
+acknowledged sweep-07:116
+acknowledged sweep-07:117
+acknowledged sweep-07:118
+acknowledged sweep-07:119
+acknowledged sweep-07:120
+acknowledged sweep-07:121
+acknowledged sweep-07:122
+acknowledged sweep-07:123
+acknowledged sweep-07:124
+acknowledged sweep-07:125
+acknowledged sweep-07:126
+acknowledged sweep-07:127
+acknowledged sweep-07:128
+acknowledged sweep-07:129
+acknowledged sweep-07:130
+acknowledged sweep-07:131
+acknowledged sweep-07:132
+acknowledged sweep-07:133
+acknowledged sweep-07:134
+acknowledged sweep-07:135
+acknowledged sweep-07:136
+acknowledged sweep-07:137
+acknowledged sweep-07:138
+acknowledged sweep-07:139
+acknowledged sweep-07:140
+acknowledged sweep-07:141
+acknowledged sweep-07:142
+acknowledged sweep-07:143
+acknowledged sweep-07:144
+acknowledged sweep-07:145
+acknowledged sweep-07:146
+acknowledged sweep-07:147
+acknowledged sweep-07:148
+acknowledged sweep-07:149
+acknowledged sweep-07:150
+acknowledged sweep-07:151
+acknowledged sweep-07:152
+acknowledged sweep-07:153
+acknowledged sweep-07:154
+acknowledged sweep-07:155
+acknowledged sweep-07:156
+acknowledged sweep-07:157
+acknowledged sweep-07:158
+acknowledged sweep-07:159

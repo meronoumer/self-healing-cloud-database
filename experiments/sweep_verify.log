@@ -1,0 +1,40 @@
+run: sweep-01
+acknowledged: 175
+present after recovery: 175
+missing acknowledged IDs: []
+run: sweep-02
+acknowledged: 188
+present after recovery: 188
+missing acknowledged IDs: []
+run: sweep-03
+acknowledged: 181
+present after recovery: 181
+missing acknowledged IDs: []
+run: sweep-04
+acknowledged: 186
+present after recovery: 186
+missing acknowledged IDs: []
+run: sweep-05
+acknowledged: 184
+present after recovery: 184
+missing acknowledged IDs: []
+run: sweep-06
+acknowledged: 178
+present after recovery: 178
+missing acknowledged IDs: []
+run: sweep-07
+acknowledged: 159
+present after recovery: 159
+missing acknowledged IDs: []
+run: sweep-08
+acknowledged: 165
+present after recovery: 165
+missing acknowledged IDs: []
+run: sweep-09
+acknowledged: 169
+present after recovery: 169
+missing acknowledged IDs: []
+run: sweep-10
+acknowledged: 181
+present after recovery: 181
+missing acknowledged IDs: []

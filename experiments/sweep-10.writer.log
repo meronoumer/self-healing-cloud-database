@@ -1,0 +1,224 @@
+acknowledged sweep-10:1
+acknowledged sweep-10:2
+acknowledged sweep-10:3
+acknowledged sweep-10:4
+acknowledged sweep-10:5
+acknowledged sweep-10:6
+acknowledged sweep-10:7
+acknowledged sweep-10:8
+acknowledged sweep-10:9
+acknowledged sweep-10:10
+acknowledged sweep-10:11
+acknowledged sweep-10:12
+acknowledged sweep-10:13
+acknowledged sweep-10:14
+acknowledged sweep-10:15
+acknowledged sweep-10:16
+acknowledged sweep-10:17
+acknowledged sweep-10:18
+acknowledged sweep-10:19
+acknowledged sweep-10:20
+acknowledged sweep-10:21
+acknowledged sweep-10:22
+acknowledged sweep-10:23
+acknowledged sweep-10:24
+acknowledged sweep-10:25
+acknowledged sweep-10:26
+acknowledged sweep-10:27
+acknowledged sweep-10:28
+acknowledged sweep-10:29
+acknowledged sweep-10:30
+acknowledged sweep-10:31
+acknowledged sweep-10:32
+acknowledged sweep-10:33
+acknowledged sweep-10:34
+acknowledged sweep-10:35
+acknowledged sweep-10:36
+acknowledged sweep-10:37
+acknowledged sweep-10:38
+acknowledged sweep-10:39
+acknowledged sweep-10:40
+acknowledged sweep-10:41
+acknowledged sweep-10:42
+acknowledged sweep-10:43
+acknowledged sweep-10:44
+acknowledged sweep-10:45
+acknowledged sweep-10:46
+acknowledged sweep-10:47
+acknowledged sweep-10:48
+acknowledged sweep-10:49
+acknowledged sweep-10:50
+acknowledged sweep-10:51
+acknowledged sweep-10:52
+acknowledged sweep-10:53
+acknowledged sweep-10:54
+acknowledged sweep-10:55
+acknowledged sweep-10:56
+acknowledged sweep-10:57
+acknowledged sweep-10:58
+acknowledged sweep-10:59
+acknowledged sweep-10:60
+acknowledged sweep-10:61
+acknowledged sweep-10:62
+acknowledged sweep-10:63
+acknowledged sweep-10:64
+acknowledged sweep-10:65
+acknowledged sweep-10:66
+acknowledged sweep-10:67
+acknowledged sweep-10:68
+acknowledged sweep-10:69
+acknowledged sweep-10:70
+acknowledged sweep-10:71
+acknowledged sweep-10:72
+acknowledged sweep-10:73
+acknowledged sweep-10:74
+acknowledged sweep-10:75
+acknowledged sweep-10:76
+acknowledged sweep-10:77
+acknowledged sweep-10:78
+acknowledged sweep-10:79
+acknowledged sweep-10:80
+acknowledged sweep-10:81
+acknowledged sweep-10:82
+acknowledged sweep-10:83
+acknowledged sweep-10:84
+acknowledged sweep-10:85
+acknowledged sweep-10:86
+acknowledged sweep-10:87
+acknowledged sweep-10:88
+acknowledged sweep-10:89
+acknowledged sweep-10:90
+acknowledged sweep-10:91
+acknowledged sweep-10:92
+connect failed; retrying sweep-10:93: connection timeout expired
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection timeout expired
+connect failed; retrying sweep-10:93: connection timeout expired
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection timeout expired
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection timeout expired
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection timeout expired
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection timeout expired
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: FATAL:  the database system is starting up
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: FATAL:  the database system is starting up
+connect failed; retrying sweep-10:93: connection failed: connection to server at "192.168.122.92", port 5432 failed: FATAL:  the database system is not yet accepting connections
+DETAIL:  Consistent recovery state has not been yet reached.
+acknowledged sweep-10:93
+acknowledged sweep-10:94
+acknowledged sweep-10:95
+acknowledged sweep-10:96
+acknowledged sweep-10:97
+acknowledged sweep-10:98
+acknowledged sweep-10:99
+acknowledged sweep-10:100
+acknowledged sweep-10:101
+acknowledged sweep-10:102
+acknowledged sweep-10:103
+acknowledged sweep-10:104
+acknowledged sweep-10:105
+acknowledged sweep-10:106
+acknowledged sweep-10:107
+acknowledged sweep-10:108
+acknowledged sweep-10:109
+acknowledged sweep-10:110
+acknowledged sweep-10:111
+acknowledged sweep-10:112
+acknowledged sweep-10:113
+acknowledged sweep-10:114
+acknowledged sweep-10:115
+acknowledged sweep-10:116
+acknowledged sweep-10:117
+acknowledged sweep-10:118
+acknowledged sweep-10:119
+acknowledged sweep-10:120
+acknowledged sweep-10:121
+acknowledged sweep-10:122
+acknowledged sweep-10:123
+acknowledged sweep-10:124
+acknowledged sweep-10:125
+acknowledged sweep-10:126
+acknowledged sweep-10:127
+acknowledged sweep-10:128
+acknowledged sweep-10:129
+acknowledged sweep-10:130
+acknowledged sweep-10:131
+acknowledged sweep-10:132
+acknowledged sweep-10:133
+acknowledged sweep-10:134
+acknowledged sweep-10:135
+acknowledged sweep-10:136
+acknowledged sweep-10:137
+acknowledged sweep-10:138
+acknowledged sweep-10:139
+acknowledged sweep-10:140
+acknowledged sweep-10:141
+acknowledged sweep-10:142
+acknowledged sweep-10:143
+acknowledged sweep-10:144
+acknowledged sweep-10:145
+acknowledged sweep-10:146
+acknowledged sweep-10:147
+acknowledged sweep-10:148
+acknowledged sweep-10:149
+acknowledged sweep-10:150
+acknowledged sweep-10:151
+acknowledged sweep-10:152
+acknowledged sweep-10:153
+acknowledged sweep-10:154
+acknowledged sweep-10:155
+acknowledged sweep-10:156
+acknowledged sweep-10:157
+acknowledged sweep-10:158
+acknowledged sweep-10:159
+acknowledged sweep-10:160
+acknowledged sweep-10:161
+acknowledged sweep-10:162
+acknowledged sweep-10:163
+acknowledged sweep-10:164
+acknowledged sweep-10:165
+acknowledged sweep-10:166
+acknowledged sweep-10:167
+acknowledged sweep-10:168
+acknowledged sweep-10:169
+acknowledged sweep-10:170
+acknowledged sweep-10:171
+acknowledged sweep-10:172
+acknowledged sweep-10:173
+acknowledged sweep-10:174
+acknowledged sweep-10:175
+acknowledged sweep-10:176
+acknowledged sweep-10:177
+acknowledged sweep-10:178
+acknowledged sweep-10:179
+acknowledged sweep-10:180
+acknowledged sweep-10:181

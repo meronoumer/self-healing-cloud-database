@@ -1,0 +1,229 @@
+acknowledged sweep-02:1
+acknowledged sweep-02:2
+acknowledged sweep-02:3
+acknowledged sweep-02:4
+acknowledged sweep-02:5
+acknowledged sweep-02:6
+acknowledged sweep-02:7
+acknowledged sweep-02:8
+acknowledged sweep-02:9
+acknowledged sweep-02:10
+acknowledged sweep-02:11
+acknowledged sweep-02:12
+acknowledged sweep-02:13
+acknowledged sweep-02:14
+acknowledged sweep-02:15
+acknowledged sweep-02:16
+acknowledged sweep-02:17
+acknowledged sweep-02:18
+acknowledged sweep-02:19
+acknowledged sweep-02:20
+acknowledged sweep-02:21
+acknowledged sweep-02:22
+acknowledged sweep-02:23
+acknowledged sweep-02:24
+acknowledged sweep-02:25
+acknowledged sweep-02:26
+acknowledged sweep-02:27
+acknowledged sweep-02:28
+acknowledged sweep-02:29
+acknowledged sweep-02:30
+acknowledged sweep-02:31
+acknowledged sweep-02:32
+acknowledged sweep-02:33
+acknowledged sweep-02:34
+acknowledged sweep-02:35
+acknowledged sweep-02:36
+acknowledged sweep-02:37
+acknowledged sweep-02:38
+acknowledged sweep-02:39
+acknowledged sweep-02:40
+acknowledged sweep-02:41
+acknowledged sweep-02:42
+acknowledged sweep-02:43
+acknowledged sweep-02:44
+acknowledged sweep-02:45
+acknowledged sweep-02:46
+acknowledged sweep-02:47
+acknowledged sweep-02:48
+acknowledged sweep-02:49
+acknowledged sweep-02:50
+acknowledged sweep-02:51
+acknowledged sweep-02:52
+acknowledged sweep-02:53
+acknowledged sweep-02:54
+acknowledged sweep-02:55
+acknowledged sweep-02:56
+acknowledged sweep-02:57
+acknowledged sweep-02:58
+acknowledged sweep-02:59
+acknowledged sweep-02:60
+acknowledged sweep-02:61
+acknowledged sweep-02:62
+acknowledged sweep-02:63
+acknowledged sweep-02:64
+acknowledged sweep-02:65
+acknowledged sweep-02:66
+acknowledged sweep-02:67
+acknowledged sweep-02:68
+acknowledged sweep-02:69
+acknowledged sweep-02:70
+acknowledged sweep-02:71
+acknowledged sweep-02:72
+acknowledged sweep-02:73
+acknowledged sweep-02:74
+acknowledged sweep-02:75
+acknowledged sweep-02:76
+acknowledged sweep-02:77
+acknowledged sweep-02:78
+acknowledged sweep-02:79
+acknowledged sweep-02:80
+acknowledged sweep-02:81
+acknowledged sweep-02:82
+acknowledged sweep-02:83
+acknowledged sweep-02:84
+acknowledged sweep-02:85
+acknowledged sweep-02:86
+acknowledged sweep-02:87
+acknowledged sweep-02:88
+acknowledged sweep-02:89
+acknowledged sweep-02:90
+acknowledged sweep-02:91
+connect failed; retrying sweep-02:92: connection timeout expired
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection timeout expired
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection timeout expired
+connect failed; retrying sweep-02:92: connection timeout expired
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection timeout expired
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection timeout expired
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection timeout expired
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: FATAL:  the database system is starting up
+connect failed; retrying sweep-02:92: connection failed: connection to server at "192.168.122.92", port 5432 failed: FATAL:  the database system is starting up
+acknowledged sweep-02:92
+acknowledged sweep-02:93
+acknowledged sweep-02:94
+acknowledged sweep-02:95
+acknowledged sweep-02:96
+acknowledged sweep-02:97
+acknowledged sweep-02:98
+acknowledged sweep-02:99
+acknowledged sweep-02:100
+acknowledged sweep-02:101
+acknowledged sweep-02:102
+acknowledged sweep-02:103
+acknowledged sweep-02:104
+acknowledged sweep-02:105
+acknowledged sweep-02:106
+acknowledged sweep-02:107
+acknowledged sweep-02:108
+acknowledged sweep-02:109
+acknowledged sweep-02:110
+acknowledged sweep-02:111
+acknowledged sweep-02:112
+acknowledged sweep-02:113
+acknowledged sweep-02:114
+acknowledged sweep-02:115
+acknowledged sweep-02:116
+acknowledged sweep-02:117
+acknowledged sweep-02:118
+acknowledged sweep-02:119
+acknowledged sweep-02:120
+acknowledged sweep-02:121
+acknowledged sweep-02:122
+acknowledged sweep-02:123
+acknowledged sweep-02:124
+acknowledged sweep-02:125
+acknowledged sweep-02:126
+acknowledged sweep-02:127
+acknowledged sweep-02:128
+acknowledged sweep-02:129
+acknowledged sweep-02:130
+acknowledged sweep-02:131
+acknowledged sweep-02:132
+acknowledged sweep-02:133
+acknowledged sweep-02:134
+acknowledged sweep-02:135
+acknowledged sweep-02:136
+acknowledged sweep-02:137
+acknowledged sweep-02:138
+acknowledged sweep-02:139
+acknowledged sweep-02:140
+acknowledged sweep-02:141
+acknowledged sweep-02:142
+acknowledged sweep-02:143
+acknowledged sweep-02:144
+acknowledged sweep-02:145
+acknowledged sweep-02:146
+acknowledged sweep-02:147
+acknowledged sweep-02:148
+acknowledged sweep-02:149
+acknowledged sweep-02:150
+acknowledged sweep-02:151
+acknowledged sweep-02:152
+acknowledged sweep-02:153
+acknowledged sweep-02:154
+acknowledged sweep-02:155
+acknowledged sweep-02:156
+acknowledged sweep-02:157
+acknowledged sweep-02:158
+acknowledged sweep-02:159
+acknowledged sweep-02:160
+acknowledged sweep-02:161
+acknowledged sweep-02:162
+acknowledged sweep-02:163
+acknowledged sweep-02:164
+acknowledged sweep-02:165
+acknowledged sweep-02:166
+acknowledged sweep-02:167
+acknowledged sweep-02:168
+acknowledged sweep-02:169
+acknowledged sweep-02:170
+acknowledged sweep-02:171
+acknowledged sweep-02:172
+acknowledged sweep-02:173
+acknowledged sweep-02:174
+acknowledged sweep-02:175
+acknowledged sweep-02:176
+acknowledged sweep-02:177
+acknowledged sweep-02:178
+acknowledged sweep-02:179
+acknowledged sweep-02:180
+acknowledged sweep-02:181
+acknowledged sweep-02:182
+acknowledged sweep-02:183
+acknowledged sweep-02:184
+acknowledged sweep-02:185
+acknowledged sweep-02:186
+acknowledged sweep-02:187
+acknowledged sweep-02:188

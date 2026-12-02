@@ -1,0 +1,77 @@
+{"t": 1796170302.6358302, "iso": "2026-12-02T00:11:42.635830+00:00", "mode": "real", "event": "verify_probe", "db_responds": true, "vm_state": "running"}
+{"t": 1796170439.5516763, "iso": "2026-12-02T00:13:59.551676+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170442.5546641, "iso": "2026-12-02T00:14:02.554664+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170443.6119785, "iso": "2026-12-02T00:14:03.611979+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170443.673664, "iso": "2026-12-02T00:14:03.673664+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170443.6738706, "iso": "2026-12-02T00:14:03.673871+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796170461.9001608, "iso": "2026-12-02T00:14:21.900161+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796170514.816138, "iso": "2026-12-02T00:15:14.816138+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170517.8182309, "iso": "2026-12-02T00:15:17.818231+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170520.8200977, "iso": "2026-12-02T00:15:20.820098+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170520.9380846, "iso": "2026-12-02T00:15:20.938085+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170520.9393432, "iso": "2026-12-02T00:15:20.939343+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796170539.284055, "iso": "2026-12-02T00:15:39.284055+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796170592.432883, "iso": "2026-12-02T00:16:32.432883+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170595.4383128, "iso": "2026-12-02T00:16:35.438313+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170596.5079374, "iso": "2026-12-02T00:16:36.507937+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170596.5995078, "iso": "2026-12-02T00:16:36.599508+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170596.5996773, "iso": "2026-12-02T00:16:36.599677+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796170613.755713, "iso": "2026-12-02T00:16:53.755713+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796170667.6763005, "iso": "2026-12-02T00:17:47.676301+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170670.678238, "iso": "2026-12-02T00:17:50.678238+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170673.6802266, "iso": "2026-12-02T00:17:53.680227+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170673.722452, "iso": "2026-12-02T00:17:53.722452+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170673.7226205, "iso": "2026-12-02T00:17:53.722620+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796170690.024199, "iso": "2026-12-02T00:18:10.024199+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796170742.7849987, "iso": "2026-12-02T00:19:02.784999+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170745.7869985, "iso": "2026-12-02T00:19:05.786999+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170746.8439229, "iso": "2026-12-02T00:19:06.843923+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170746.9184065, "iso": "2026-12-02T00:19:06.918406+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170746.918582, "iso": "2026-12-02T00:19:06.918582+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796170764.0389729, "iso": "2026-12-02T00:19:24.038973+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796170817.0374339, "iso": "2026-12-02T00:20:17.037434+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170820.0410175, "iso": "2026-12-02T00:20:20.041018+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170823.0427287, "iso": "2026-12-02T00:20:23.042729+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170823.094592, "iso": "2026-12-02T00:20:23.094592+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170823.0947876, "iso": "2026-12-02T00:20:23.094788+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796170840.245241, "iso": "2026-12-02T00:20:40.245241+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796170894.053097, "iso": "2026-12-02T00:21:34.053097+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170897.0593636, "iso": "2026-12-02T00:21:37.059364+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170900.061149, "iso": "2026-12-02T00:21:40.061149+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170900.1771753, "iso": "2026-12-02T00:21:40.177175+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170900.1773481, "iso": "2026-12-02T00:21:40.177348+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796170919.3941329, "iso": "2026-12-02T00:21:59.394133+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796170972.1569586, "iso": "2026-12-02T00:22:52.156959+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796170975.1591225, "iso": "2026-12-02T00:22:55.159122+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796170978.1611018, "iso": "2026-12-02T00:22:58.161102+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796170978.2076921, "iso": "2026-12-02T00:22:58.207692+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796170978.2079005, "iso": "2026-12-02T00:22:58.207901+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796171000.8687596, "iso": "2026-12-02T00:23:20.868760+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796171053.6979544, "iso": "2026-12-02T00:24:13.697954+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796171056.7000177, "iso": "2026-12-02T00:24:16.700018+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796171057.7560084, "iso": "2026-12-02T00:24:17.756008+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796171057.888868, "iso": "2026-12-02T00:24:17.888868+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796171057.8891206, "iso": "2026-12-02T00:24:17.889121+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796171077.086023, "iso": "2026-12-02T00:24:37.086023+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796171129.201281, "iso": "2026-12-02T00:25:29.201281+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796171130.396147, "iso": "2026-12-02T00:25:30.396147+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796171133.3979115, "iso": "2026-12-02T00:25:33.397912+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796171133.4515035, "iso": "2026-12-02T00:25:33.451504+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "shut off"}
+{"t": 1796171133.451759, "iso": "2026-12-02T00:25:33.451759+00:00", "mode": "real", "event": "restart_requested", "vm_state": "shut off"}
+{"t": 1796171153.8049228, "iso": "2026-12-02T00:25:53.804923+00:00", "mode": "real", "event": "service_recovered"}
+{"t": 1796174107.8046281, "iso": "2026-12-02T01:15:07.804628+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796174108.988616, "iso": "2026-12-02T01:15:08.988616+00:00", "mode": "real", "event": "database_healthy_again", "consecutive_failures_cleared": 1}
+{"t": 1796240856.4858942, "iso": "2026-12-02T19:47:36.485894+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796240859.5125482, "iso": "2026-12-02T19:47:39.512548+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796240862.5159879, "iso": "2026-12-02T19:47:42.515988+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796240862.897444, "iso": "2026-12-02T19:47:42.897444+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "running"}
+{"t": 1796240862.8978887, "iso": "2026-12-02T19:47:42.897889+00:00", "mode": "real", "event": "vm_running_but_database_unreachable", "vm_state": "running"}
+{"t": 1796240865.8996348, "iso": "2026-12-02T19:47:45.899635+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796240866.9533408, "iso": "2026-12-02T19:47:46.953341+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 2}
+{"t": 1796240869.968374, "iso": "2026-12-02T19:47:49.968374+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 3}
+{"t": 1796240870.1510832, "iso": "2026-12-02T19:47:50.151083+00:00", "mode": "real", "event": "failure_declared", "consecutive_failures": 3, "vm_state": "running"}
+{"t": 1796240870.1525242, "iso": "2026-12-02T19:47:50.152524+00:00", "mode": "real", "event": "vm_running_but_database_unreachable", "vm_state": "running"}
+{"t": 1796241096.1881437, "iso": "2026-12-02T19:51:36.188144+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796241097.2218173, "iso": "2026-12-02T19:51:37.221817+00:00", "mode": "real", "event": "database_healthy_again", "consecutive_failures_cleared": 1}
+{"t": 1796241119.7128272, "iso": "2026-12-02T19:51:59.712827+00:00", "mode": "real", "event": "probe_failed", "consecutive_failures": 1}
+{"t": 1796241120.7788644, "iso": "2026-12-02T19:52:00.778864+00:00", "mode": "real", "event": "database_healthy_again", "consecutive_failures_cleared": 1}
