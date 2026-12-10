@@ -1,0 +1,4 @@
+- PostgreSQL: fsync=on, synchronous_commit=on (defaults)
+- QEMU disk: qcow2, no cache= set (default writeback)
+- Fault: virsh destroy = VM crash only; host OS and page cache survive (not a power-loss test)
+- Host: Dell Latitude 7380, i5-7300U, 2 CPUs, 14 GB RAM
