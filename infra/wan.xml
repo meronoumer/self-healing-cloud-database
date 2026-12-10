@@ -1,0 +1,10 @@
+<network>
+  <name>wan</name>
+  <ip address='10.10.0.1' netmask='255.255.255.0'>
+    <dhcp>
+      <range start='10.10.0.100' end='10.10.0.200'/>
+      <host mac='52:54:00:0e:d6:e0' ip='10.10.0.10'/>
+      <host mac='52:54:00:90:3d:70' ip='10.10.0.20'/>
+    </dhcp>
+  </ip>
+</network>
