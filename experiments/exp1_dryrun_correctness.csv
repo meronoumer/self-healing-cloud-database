@@ -1,0 +1,4 @@
+run_id,table,acknowledged,missing_on_edge,unsynced_on_edge,cloud_rows,cloud_distinct,lost,duplicates,resends,batches_confirmed,batches_failed,connects_failed,drained,verified_at
+e1-12100122-001-down-default-5s-r1,cloud_records,250,0,0,250,250,0,0,0,99,0,0,True,1796883803.183594
+e1-12100122-002-drop-default-5s-r1,cloud_records,250,0,0,250,250,0,0,0,100,0,0,True,1796883840.5629966
+e1-12100122-003-reject-default-5s-r1,cloud_records,250,0,0,250,250,0,0,0,102,1,5,True,1796883877.7726521

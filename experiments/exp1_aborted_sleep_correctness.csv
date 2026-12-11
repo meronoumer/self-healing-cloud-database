@@ -1,0 +1,3 @@
+run_id,table,acknowledged,missing_on_edge,unsynced_on_edge,cloud_rows,cloud_distinct,lost,duplicates,resends,batches_confirmed,batches_failed,connects_failed,drained,verified_at
+e1-12102037-002-down-default-20s-r3,cloud_records,400,0,0,400,400,0,0,0,76,0,0,True,1796953106.6537948
+e1-12102037-003-drop-default-60s-r2,cloud_records,800,0,0,800,800,0,0,0,72,0,0,True,1796953237.584581

@@ -1,0 +1,3 @@
+run_id,cut,profile,outage_s,rep,cut_t,restore_t,outage_actual_s,noticed_s,first_error,stall_s,catchup_s,acknowledged,lost,duplicates,drained
+e1-12102037-002-down-default-20s-r3,down,default,20,3,1796953074.9074934,1796953096.4691079,20.074195861816406,,,5.278740644454956,5.376845121383667,400,0,0,True
+e1-12102037-003-drop-default-60s-r2,drop,default,60,2,1796953129.0048122,1796953190.980878,60.05473971366882,,,44.9687123298645,45.27855896949768,800,0,0,True
