@@ -11222,3 +11222,997 @@
 {"t": 1796959867.8671079, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1796959867.8537395, "took_s": 0.013357162475585938}
 {"t": 1796959868.0852835, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1796959868.0714092, "took_s": 0.013860940933227539}
 {"t": 1796959868.3025105, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1796959868.2882771, "took_s": 0.014220952987670898}
+{"t": 1797449047.259367, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default"}
+{"t": 1797449420.7959707, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default"}
+{"t": 1797449420.916366, "event": "connect_ok", "took_s": 0.0940256118774414}
+{"t": 1797449420.9586062, "event": "batch_confirmed", "n": 30, "inserted": 30, "already_present": 0, "sent_t": 1797449420.9164212, "took_s": 0.042180538177490234}
+{"t": 1797449422.4004097, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449422.3772044, "took_s": 0.023192882537841797}
+{"t": 1797449422.625431, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449422.6049204, "took_s": 0.020498991012573242}
+{"t": 1797449422.6416216, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449422.6265278, "took_s": 0.015084505081176758}
+{"t": 1797449422.8570404, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449422.8441422, "took_s": 0.012888908386230469}
+{"t": 1797449423.0743365, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449423.0595338, "took_s": 0.014792919158935547}
+{"t": 1797449423.2944252, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449423.2770674, "took_s": 0.017347097396850586}
+{"t": 1797449423.5107293, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449423.4971244, "took_s": 0.013507604598999023}
+{"t": 1797449423.7321591, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449423.7175126, "took_s": 0.014635086059570312}
+{"t": 1797449423.7476068, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449423.7334764, "took_s": 0.014118432998657227}
+{"t": 1797449423.966052, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449423.9505079, "took_s": 0.015532970428466797}
+{"t": 1797449424.183227, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449424.1693785, "took_s": 0.01383829116821289}
+{"t": 1797449424.4051251, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449424.3862078, "took_s": 0.018904447555541992}
+{"t": 1797449424.6359534, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449424.6096303, "took_s": 0.026311635971069336}
+{"t": 1797449424.6537955, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449424.6373894, "took_s": 0.016395092010498047}
+{"t": 1797449424.8723178, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449424.857392, "took_s": 0.014914274215698242}
+{"t": 1797449425.0922444, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449425.076118, "took_s": 0.01611495018005371}
+{"t": 1797449425.310254, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449425.2951565, "took_s": 0.015086174011230469}
+{"t": 1797449425.5309255, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449425.513164, "took_s": 0.01775074005126953}
+{"t": 1797449425.5475225, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449425.532223, "took_s": 0.01528787612915039}
+{"t": 1797449425.7641628, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449425.7502801, "took_s": 0.013871908187866211}
+{"t": 1797449425.980841, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449425.966926, "took_s": 0.013904094696044922}
+{"t": 1797449426.197868, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449426.1834137, "took_s": 0.014443635940551758}
+{"t": 1797449426.4245427, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449426.4005353, "took_s": 0.023995399475097656}
+{"t": 1797449426.6437583, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449426.6281993, "took_s": 0.015546083450317383}
+{"t": 1797449426.8623047, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449426.8466246, "took_s": 0.01566934585571289}
+{"t": 1797449427.0802214, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449427.065026, "took_s": 0.015184640884399414}
+{"t": 1797449427.2979639, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449427.2830236, "took_s": 0.014928817749023438}
+{"t": 1797449427.554103, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449427.504224, "took_s": 0.0498661994934082}
+{"t": 1797449427.6004558, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449427.5561442, "took_s": 0.04429888725280762}
+{"t": 1797449427.8332324, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449427.8156397, "took_s": 0.01758122444152832}
+{"t": 1797449427.849188, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449427.8346071, "took_s": 0.014569997787475586}
+{"t": 1797449428.0664353, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449428.0519774, "took_s": 0.01444697380065918}
+{"t": 1797449428.2821693, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449428.2690732, "took_s": 0.013085603713989258}
+{"t": 1797449428.5080645, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449428.4849007, "took_s": 0.023152589797973633}
+{"t": 1797449428.7491117, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449428.726204, "took_s": 0.02290177345275879}
+{"t": 1797449428.7593014, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449428.7497828, "took_s": 0.009513139724731445}
+{"t": 1797449428.976026, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449428.9613998, "took_s": 0.014614582061767578}
+{"t": 1797449429.194456, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449429.178955, "took_s": 0.015490293502807617}
+{"t": 1797449429.414964, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449429.3974388, "took_s": 0.017514467239379883}
+{"t": 1797449429.635151, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449429.6181295, "took_s": 0.01701068878173828}
+{"t": 1797449429.6500344, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449429.6363277, "took_s": 0.013695716857910156}
+{"t": 1797449429.8670104, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449429.8528333, "took_s": 0.014165878295898438}
+{"t": 1797449430.0853128, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449430.0698802, "took_s": 0.015421867370605469}
+{"t": 1797449430.3022192, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449430.288212, "took_s": 0.013996124267578125}
+{"t": 1797449430.530883, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449430.505923, "took_s": 0.024949073791503906}
+{"t": 1797449430.5457656, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449430.532148, "took_s": 0.01360630989074707}
+{"t": 1797449430.786766, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449430.7486165, "took_s": 0.0370175838470459}
+{"t": 1797449431.0325978, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449430.994179, "took_s": 0.038405418395996094}
+{"t": 1797449431.264465, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449431.2463672, "took_s": 0.01808762550354004}
+{"t": 1797449431.483749, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449431.4694462, "took_s": 0.014291763305664062}
+{"t": 1797449431.7344882, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449431.6902068, "took_s": 0.04427051544189453}
+{"t": 1797449431.7651052, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449431.7386403, "took_s": 0.026451587677001953}
+{"t": 1797449431.9793885, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449431.9673395, "took_s": 0.012043237686157227}
+{"t": 1797449432.2224684, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449432.1850924, "took_s": 0.03736543655395508}
+{"t": 1797449432.444959, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449432.4297433, "took_s": 0.015209436416625977}
+{"t": 1797449432.6619554, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449432.646246, "took_s": 0.01570439338684082}
+{"t": 1797449432.877731, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449432.8630707, "took_s": 0.014655590057373047}
+{"t": 1797449538.4524553, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449433.082012, "took_s": 105.37043166160583}
+{"t": 1797449538.4732103, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.454094, "took_s": 0.01910543441772461}
+{"t": 1797449538.4960759, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.4748807, "took_s": 0.02118396759033203}
+{"t": 1797449538.5169244, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.4975603, "took_s": 0.01935267448425293}
+{"t": 1797449538.53918, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.5190613, "took_s": 0.02010798454284668}
+{"t": 1797449538.5602012, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.5408142, "took_s": 0.019376039505004883}
+{"t": 1797449538.5834067, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.5620515, "took_s": 0.021344661712646484}
+{"t": 1797449538.6043544, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.584989, "took_s": 0.019354581832885742}
+{"t": 1797449538.6274393, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.6060529, "took_s": 0.021375656127929688}
+{"t": 1797449538.6484454, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.6293962, "took_s": 0.019037961959838867}
+{"t": 1797449538.6692336, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.6501417, "took_s": 0.019080400466918945}
+{"t": 1797449538.6890109, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.6709094, "took_s": 0.01809072494506836}
+{"t": 1797449538.7096384, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.690511, "took_s": 0.019116640090942383}
+{"t": 1797449538.730367, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.71122, "took_s": 0.019135475158691406}
+{"t": 1797449538.7524831, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.7321298, "took_s": 0.020342588424682617}
+{"t": 1797449538.7732618, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.7542036, "took_s": 0.019047260284423828}
+{"t": 1797449538.7941449, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.7749598, "took_s": 0.019173860549926758}
+{"t": 1797449538.8146248, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.7957106, "took_s": 0.018901824951171875}
+{"t": 1797449538.839537, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.8168018, "took_s": 0.022724390029907227}
+{"t": 1797449538.8592556, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.8412902, "took_s": 0.01795506477355957}
+{"t": 1797449538.883023, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.8608906, "took_s": 0.02212071418762207}
+{"t": 1797449538.9077802, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797449538.8846328, "took_s": 0.0231320858001709}
+{"t": 1797449538.931358, "event": "batch_confirmed", "n": 8, "inserted": 8, "already_present": 0, "sent_t": 1797449538.909134, "took_s": 0.02221202850341797}
+{"t": 1797449538.9502242, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449538.935022, "took_s": 0.015193462371826172}
+{"t": 1797449539.1680808, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449539.1540337, "took_s": 0.014036178588867188}
+{"t": 1797449539.3849561, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449539.3709285, "took_s": 0.01401662826538086}
+{"t": 1797449539.601706, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449539.5878744, "took_s": 0.013818979263305664}
+{"t": 1797449539.8193996, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449539.8043985, "took_s": 0.014990568161010742}
+{"t": 1797449540.0375512, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449540.0221894, "took_s": 0.01535177230834961}
+{"t": 1797449540.2544062, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449540.240428, "took_s": 0.01396799087524414}
+{"t": 1797449540.4708147, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449540.4571874, "took_s": 0.013615846633911133}
+{"t": 1797449540.696146, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449540.6735475, "took_s": 0.02258777618408203}
+{"t": 1797449540.915185, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449540.9011388, "took_s": 0.01403951644897461}
+{"t": 1797449541.1308866, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449541.1163614, "took_s": 0.014520645141601562}
+{"t": 1797449541.1406267, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449541.1313136, "took_s": 0.009308099746704102}
+{"t": 1797449541.3968759, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449541.3418362, "took_s": 0.055033206939697266}
+{"t": 1797449541.605377, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449541.5980256, "took_s": 0.0073468685150146484}
+{"t": 1797449541.814078, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449541.8064384, "took_s": 0.007634401321411133}
+{"t": 1797449542.0260255, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449542.0154083, "took_s": 0.010607481002807617}
+{"t": 1797449542.0419552, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449542.0271573, "took_s": 0.014786958694458008}
+{"t": 1797449542.256597, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449542.2443767, "took_s": 0.012210369110107422}
+{"t": 1797449542.4713876, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449542.4591196, "took_s": 0.012258529663085938}
+{"t": 1797449542.6857119, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449542.6738453, "took_s": 0.011856555938720703}
+{"t": 1797449542.900008, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449542.8881023, "took_s": 0.011896133422851562}
+{"t": 1797449543.1272824, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449543.1038516, "took_s": 0.02341914176940918}
+{"t": 1797449543.3453112, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449543.3325675, "took_s": 0.012734413146972656}
+{"t": 1797449543.563916, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449543.54819, "took_s": 0.015713930130004883}
+{"t": 1797449543.7807899, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449543.7670765, "took_s": 0.013700008392333984}
+{"t": 1797449543.9969246, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449543.983461, "took_s": 0.013453483581542969}
+{"t": 1797449544.2129796, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449544.199641, "took_s": 0.013327360153198242}
+{"t": 1797449544.4340415, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449544.417094, "took_s": 0.01693582534790039}
+{"t": 1797449544.4480886, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449544.4354007, "took_s": 0.012677431106567383}
+{"t": 1797449544.6643145, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449544.6508765, "took_s": 0.013427019119262695}
+{"t": 1797449544.8803434, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449544.8671088, "took_s": 0.013223648071289062}
+{"t": 1797449545.095913, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449545.0831046, "took_s": 0.012796878814697266}
+{"t": 1797449545.3121512, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449545.2986314, "took_s": 0.013509273529052734}
+{"t": 1797449545.5314865, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449545.5163047, "took_s": 0.015170574188232422}
+{"t": 1797449545.5459433, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449545.5328643, "took_s": 0.013067960739135742}
+{"t": 1797449545.761823, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449545.7487793, "took_s": 0.013033151626586914}
+{"t": 1797449545.9782119, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449545.9646163, "took_s": 0.013583183288574219}
+{"t": 1797449546.197836, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449546.1809914, "took_s": 0.016831636428833008}
+{"t": 1797449546.4152415, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449546.4010117, "took_s": 0.014218807220458984}
+{"t": 1797449546.6326282, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449546.6193476, "took_s": 0.013270139694213867}
+{"t": 1797449546.850024, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449546.8353317, "took_s": 0.014681816101074219}
+{"t": 1797449547.0602021, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449547.0519881, "took_s": 0.008202791213989258}
+{"t": 1797449547.2785823, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449547.2630239, "took_s": 0.015548229217529297}
+{"t": 1797449547.4943364, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449547.481367, "took_s": 0.012957334518432617}
+{"t": 1797449547.70989, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449547.6970801, "took_s": 0.012798547744750977}
+{"t": 1797449547.9304318, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449547.9128604, "took_s": 0.017560243606567383}
+{"t": 1797449547.9442816, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449547.931809, "took_s": 0.012462377548217773}
+{"t": 1797449548.160326, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449548.1470087, "took_s": 0.013305902481079102}
+{"t": 1797449548.3814795, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449548.3641284, "took_s": 0.017339229583740234}
+{"t": 1797449548.5993614, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449548.5854611, "took_s": 0.013889789581298828}
+{"t": 1797449548.8201265, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449548.8021765, "took_s": 0.01793837547302246}
+{"t": 1797449549.0399685, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449549.0231924, "took_s": 0.01676654815673828}
+{"t": 1797449549.2576118, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449549.2430625, "took_s": 0.01453852653503418}
+{"t": 1797449549.4739642, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449549.4605286, "took_s": 0.013424873352050781}
+{"t": 1797449549.6893098, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449549.676808, "took_s": 0.01249074935913086}
+{"t": 1797449549.9057384, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449549.8920803, "took_s": 0.013646364212036133}
+{"t": 1797449550.1275194, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449550.1084793, "took_s": 0.019028902053833008}
+{"t": 1797449550.142046, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449550.1290832, "took_s": 0.012951850891113281}
+{"t": 1797449550.3578732, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449550.344803, "took_s": 0.013059139251708984}
+{"t": 1797449550.5739036, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449550.560566, "took_s": 0.013326644897460938}
+{"t": 1797449550.7908, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449550.7769022, "took_s": 0.013885736465454102}
+{"t": 1797449551.00781, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449550.9937265, "took_s": 0.014072656631469727}
+{"t": 1797449551.230228, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449551.210509, "took_s": 0.019707918167114258}
+{"t": 1797449551.245052, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449551.231537, "took_s": 0.013503789901733398}
+{"t": 1797449551.462385, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449551.4479423, "took_s": 0.01443171501159668}
+{"t": 1797449551.6788683, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449551.6652474, "took_s": 0.013609886169433594}
+{"t": 1797449551.8963265, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449551.8815303, "took_s": 0.014785289764404297}
+{"t": 1797449552.1132634, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449552.0990922, "took_s": 0.01416015625}
+{"t": 1797449552.3334692, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449552.3166962, "took_s": 0.016762495040893555}
+{"t": 1797449552.3516028, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449552.3348987, "took_s": 0.016693115234375}
+{"t": 1797449552.5718215, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449552.555036, "took_s": 0.01677417755126953}
+{"t": 1797449552.7881007, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449552.7751055, "took_s": 0.012984275817871094}
+{"t": 1797449553.0038314, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449552.990883, "took_s": 0.012936830520629883}
+{"t": 1797449553.223986, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449553.2065341, "took_s": 0.0174410343170166}
+{"t": 1797449553.2381597, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449553.2253385, "took_s": 0.012810945510864258}
+{"t": 1797449553.4532871, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449553.4408665, "took_s": 0.012410163879394531}
+{"t": 1797449553.66983, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449553.6559427, "took_s": 0.013875961303710938}
+{"t": 1797449553.885848, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449553.8725984, "took_s": 0.01323843002319336}
+{"t": 1797449554.1054752, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449554.088566, "took_s": 0.016898155212402344}
+{"t": 1797449554.325349, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449554.3082864, "took_s": 0.01705169677734375}
+{"t": 1797449554.3412945, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449554.3266127, "took_s": 0.014670848846435547}
+{"t": 1797449554.5595334, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449554.5440571, "took_s": 0.015465497970581055}
+{"t": 1797449554.7770529, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449554.764111, "took_s": 0.012930870056152344}
+{"t": 1797449554.9978664, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449554.9799266, "took_s": 0.0179290771484375}
+{"t": 1797449555.215213, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449555.2009947, "took_s": 0.014208078384399414}
+{"t": 1797449555.4338756, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449555.4196332, "took_s": 0.01423192024230957}
+{"t": 1797449555.6496277, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449555.6365607, "took_s": 0.013056039810180664}
+{"t": 1797449555.8657157, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449555.8523948, "took_s": 0.013309478759765625}
+{"t": 1797449556.0832565, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449556.0684347, "took_s": 0.01481008529663086}
+{"t": 1797449556.3006282, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449556.2863297, "took_s": 0.014287233352661133}
+{"t": 1797449556.517388, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449556.5033047, "took_s": 0.014071941375732422}
+{"t": 1797449556.7355993, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449556.7212064, "took_s": 0.014381647109985352}
+{"t": 1797449556.9514148, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449556.9383998, "took_s": 0.013004302978515625}
+{"t": 1797449557.1700118, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449557.1541622, "took_s": 0.015839338302612305}
+{"t": 1797449557.3858373, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449557.372815, "took_s": 0.013011455535888672}
+{"t": 1797449557.6018753, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449557.5885334, "took_s": 0.01333165168762207}
+{"t": 1797449557.8236012, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449557.806148, "took_s": 0.017441749572753906}
+{"t": 1797449558.0410445, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449558.027565, "took_s": 0.013468742370605469}
+{"t": 1797449558.2575295, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449558.2438567, "took_s": 0.013662338256835938}
+{"t": 1797449558.473317, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449558.4603684, "took_s": 0.012937307357788086}
+{"t": 1797449558.6898665, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449558.676002, "took_s": 0.013853788375854492}
+{"t": 1797449558.9149525, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449558.8939636, "took_s": 0.02097606658935547}
+{"t": 1797449559.1329503, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797449559.120038, "took_s": 0.012900114059448242}
+{"t": 1797449559.3519132, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449559.3356311, "took_s": 0.016271352767944336}
+{"t": 1797449559.575521, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449559.5546043, "took_s": 0.02090597152709961}
+{"t": 1797449559.7922423, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449559.7782907, "took_s": 0.013939619064331055}
+{"t": 1797449560.0088487, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449559.9951317, "took_s": 0.013705730438232422}
+{"t": 1797449560.229104, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449560.2116966, "took_s": 0.01739668846130371}
+{"t": 1797449560.2443898, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449560.2304113, "took_s": 0.013967752456665039}
+{"t": 1797449560.4602962, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449560.4472256, "took_s": 0.013059377670288086}
+{"t": 1797449560.677005, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449560.6631155, "took_s": 0.013878822326660156}
+{"t": 1797449560.9070075, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449560.8800998, "took_s": 0.026897192001342773}
+{"t": 1797449561.1285226, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449561.109856, "took_s": 0.01865553855895996}
+{"t": 1797449561.1435728, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797449561.1299572, "took_s": 0.013604164123535156}
+{"t": 1797449561.3595898, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449561.34634, "took_s": 0.013239383697509766}
+{"t": 1797449561.5804303, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449561.5624273, "took_s": 0.017992258071899414}
+{"t": 1797449561.7968004, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449561.7831228, "took_s": 0.013665914535522461}
+{"t": 1797449562.013987, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449562.0000799, "took_s": 0.01389622688293457}
+{"t": 1797449562.2551665, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797449562.2261968, "took_s": 0.028955936431884766}
+{"t": 1797451080.7969334, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451080.8386393, "event": "connect_ok", "took_s": 0.01795816421508789}
+{"t": 1797451080.8522327, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451082.4147897, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451082.46379, "event": "connect_ok", "took_s": 0.023036718368530273}
+{"t": 1797451082.4929464, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451082.4639215, "took_s": 0.029020309448242188}
+{"t": 1797451082.5078635, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451082.4937801, "took_s": 0.014078617095947266}
+{"t": 1797451082.5169115, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451082.5085087, "took_s": 0.008397579193115234}
+{"t": 1797451101.0311983, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451101.0716395, "event": "connect_ok", "took_s": 0.01768183708190918}
+{"t": 1797451101.1048555, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451102.6502576, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451102.693567, "event": "connect_ok", "took_s": 0.02024984359741211}
+{"t": 1797451102.7148588, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451102.693931, "took_s": 0.020923614501953125}
+{"t": 1797451102.7255147, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451102.715561, "took_s": 0.00994873046875}
+{"t": 1797451102.7363205, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451102.726138, "took_s": 0.010177850723266602}
+{"t": 1797451487.863, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451487.904096, "event": "connect_ok", "took_s": 0.01785421371459961}
+{"t": 1797451487.917067, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451489.4526613, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451489.4927132, "event": "connect_ok", "took_s": 0.017714262008666992}
+{"t": 1797451489.5087717, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451489.4927688, "took_s": 0.015998363494873047}
+{"t": 1797451489.520471, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451489.5096016, "took_s": 0.010865449905395508}
+{"t": 1797451489.5289402, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451489.5211294, "took_s": 0.007806301116943359}
+{"t": 1797451507.8669684, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451507.9072568, "event": "connect_ok", "took_s": 0.01741337776184082}
+{"t": 1797451507.947259, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451509.4901214, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451509.5308063, "event": "connect_ok", "took_s": 0.017590045928955078}
+{"t": 1797451509.594462, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451509.530862, "took_s": 0.06359195709228516}
+{"t": 1797451509.6223218, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451509.5971248, "took_s": 0.025186538696289062}
+{"t": 1797451509.6420474, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451509.6243844, "took_s": 0.01765131950378418}
+{"t": 1797451527.9031549, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451527.9438632, "event": "connect_ok", "took_s": 0.017688989639282227}
+{"t": 1797451527.9524949, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451529.5018837, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451529.5422983, "event": "connect_ok", "took_s": 0.017972230911254883}
+{"t": 1797451529.5797584, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451529.5423555, "took_s": 0.03739786148071289}
+{"t": 1797451529.5912147, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451529.5804799, "took_s": 0.010729789733886719}
+{"t": 1797451529.6011794, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451529.5918758, "took_s": 0.00929880142211914}
+{"t": 1797451548.7809732, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451548.8477468, "event": "connect_ok", "took_s": 0.028692007064819336}
+{"t": 1797451548.8637722, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451550.4704578, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451550.5111547, "event": "connect_ok", "took_s": 0.018009185791015625}
+{"t": 1797451550.5290112, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451550.5112116, "took_s": 0.01779460906982422}
+{"t": 1797451550.546447, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451550.5297158, "took_s": 0.016719818115234375}
+{"t": 1797451550.5641658, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451550.5482888, "took_s": 0.015865087509155273}
+{"t": 1797451569.3895354, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451569.429113, "event": "connect_ok", "took_s": 0.017281293869018555}
+{"t": 1797451569.4405851, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451570.9635015, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451571.0053513, "event": "connect_ok", "took_s": 0.0189816951751709}
+{"t": 1797451571.0184984, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451571.0054097, "took_s": 0.01308441162109375}
+{"t": 1797451571.0314624, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451571.0192595, "took_s": 0.012198686599731445}
+{"t": 1797451571.040773, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451571.0321198, "took_s": 0.00864100456237793}
+{"t": 1797451589.463868, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451589.504199, "event": "connect_ok", "took_s": 0.017436742782592773}
+{"t": 1797451589.517677, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451591.0659022, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451591.1063824, "event": "connect_ok", "took_s": 0.01800847053527832}
+{"t": 1797451591.1204712, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451591.1064382, "took_s": 0.014028310775756836}
+{"t": 1797451591.132373, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451591.121195, "took_s": 0.011172771453857422}
+{"t": 1797451591.1417098, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451591.1331298, "took_s": 0.008574724197387695}
+{"t": 1797451610.3169403, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451610.356919, "event": "connect_ok", "took_s": 0.017421722412109375}
+{"t": 1797451610.3948405, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451611.9510868, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451611.991455, "event": "connect_ok", "took_s": 0.01766800880432129}
+{"t": 1797451611.999867, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451611.9915094, "took_s": 0.008352994918823242}
+{"t": 1797451612.010664, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451612.0005598, "took_s": 0.010099411010742188}
+{"t": 1797451612.019587, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451612.0112534, "took_s": 0.008328914642333984}
+{"t": 1797451630.4259665, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451630.4668033, "event": "connect_ok", "took_s": 0.018376827239990234}
+{"t": 1797451630.5041122, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451632.055969, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451632.09585, "event": "connect_ok", "took_s": 0.017686128616333008}
+{"t": 1797451632.1090822, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451632.095906, "took_s": 0.013171672821044922}
+{"t": 1797451632.1197145, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451632.1098335, "took_s": 0.00987553596496582}
+{"t": 1797451632.1290824, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451632.1203868, "took_s": 0.008690595626831055}
+{"t": 1797451650.4579387, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451650.498964, "event": "connect_ok", "took_s": 0.0176849365234375}
+{"t": 1797451650.5094204, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451652.0604146, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451652.1010652, "event": "connect_ok", "took_s": 0.018128395080566406}
+{"t": 1797451652.183142, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451652.1011202, "took_s": 0.08200979232788086}
+{"t": 1797451652.2061772, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451652.185448, "took_s": 0.020717620849609375}
+{"t": 1797451652.22471, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451652.2080264, "took_s": 0.016671419143676758}
+{"t": 1797451671.2992613, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451671.3401127, "event": "connect_ok", "took_s": 0.017856359481811523}
+{"t": 1797451671.355513, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451672.9011757, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451672.9420378, "event": "connect_ok", "took_s": 0.017812013626098633}
+{"t": 1797451672.972211, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451672.9420934, "took_s": 0.030112743377685547}
+{"t": 1797451672.9835021, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451672.9729533, "took_s": 0.010544061660766602}
+{"t": 1797451672.9923258, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451672.984115, "took_s": 0.00820612907409668}
+{"t": 1797451692.4240968, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451692.4740505, "event": "connect_ok", "took_s": 0.02469658851623535}
+{"t": 1797451692.4865808, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451694.1382318, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451694.1828048, "event": "connect_ok", "took_s": 0.020342588424682617}
+{"t": 1797451694.1968405, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451694.1828609, "took_s": 0.013974905014038086}
+{"t": 1797451694.209729, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451694.1983557, "took_s": 0.011368751525878906}
+{"t": 1797451694.220083, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451694.2103124, "took_s": 0.009765863418579102}
+{"t": 1797451712.8147714, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451712.854907, "event": "connect_ok", "took_s": 0.017549753189086914}
+{"t": 1797451712.877017, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451714.4225938, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451714.4627175, "event": "connect_ok", "took_s": 0.017584800720214844}
+{"t": 1797451714.4887815, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451714.4627757, "took_s": 0.026001453399658203}
+{"t": 1797451714.4999776, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451714.4894426, "took_s": 0.01052999496459961}
+{"t": 1797451714.5095303, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451714.5005758, "took_s": 0.008936166763305664}
+{"t": 1797451733.707289, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451733.7472875, "event": "connect_ok", "took_s": 0.017545461654663086}
+{"t": 1797451733.760316, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451735.3196683, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451735.3601172, "event": "connect_ok", "took_s": 0.018060922622680664}
+{"t": 1797451735.378704, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451735.3601747, "took_s": 0.018524885177612305}
+{"t": 1797451735.3892047, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451735.3793976, "took_s": 0.009795904159545898}
+{"t": 1797451735.408103, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451735.3913054, "took_s": 0.016785621643066406}
+{"t": 1797451754.1523626, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451754.1998327, "event": "connect_ok", "took_s": 0.022600412368774414}
+{"t": 1797451754.2159832, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451755.8724916, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451755.9206002, "event": "connect_ok", "took_s": 0.023344755172729492}
+{"t": 1797451755.9906855, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451755.920676, "took_s": 0.07000470161437988}
+{"t": 1797451756.0043597, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451755.9915664, "took_s": 0.012780904769897461}
+{"t": 1797451756.0383182, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451756.007336, "took_s": 0.03096938133239746}
+{"t": 1797451774.8265598, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451774.8769858, "event": "connect_ok", "took_s": 0.0242612361907959}
+{"t": 1797451774.9406908, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451776.5837643, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451776.6280534, "event": "connect_ok", "took_s": 0.019780874252319336}
+{"t": 1797451776.6967099, "event": "batch_confirmed", "n": 50, "inserted": 0, "already_present": 50, "sent_t": 1797451776.628117, "took_s": 0.0685877799987793}
+{"t": 1797451776.710639, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451776.6974738, "took_s": 0.013160467147827148}
+{"t": 1797451776.7201405, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451776.7112699, "took_s": 0.008858680725097656}
+{"t": 1797451796.729843, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451796.770048, "event": "connect_ok", "took_s": 0.01745319366455078}
+{"t": 1797451796.7828414, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451798.3439515, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451798.3842552, "event": "connect_ok", "took_s": 0.017760753631591797}
+{"t": 1797451798.4000492, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451798.3843105, "took_s": 0.015727519989013672}
+{"t": 1797451798.416222, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451798.4033487, "took_s": 0.01286768913269043}
+{"t": 1797451798.425421, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451798.4169977, "took_s": 0.00841832160949707}
+{"t": 1797451816.8142686, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451816.8549292, "event": "connect_ok", "took_s": 0.018033981323242188}
+{"t": 1797451816.8660889, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451818.4260814, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451818.48382, "event": "connect_ok", "took_s": 0.03320622444152832}
+{"t": 1797451818.5148363, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451818.4838781, "took_s": 0.030953407287597656}
+{"t": 1797451818.539989, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451818.5155873, "took_s": 0.024396896362304688}
+{"t": 1797451818.556757, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451818.5406358, "took_s": 0.016115903854370117}
+{"t": 1797451836.8278441, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451836.8677785, "event": "connect_ok", "took_s": 0.017298221588134766}
+{"t": 1797451836.8805325, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451838.4244351, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451838.4647784, "event": "connect_ok", "took_s": 0.017926454544067383}
+{"t": 1797451838.5406132, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451838.4648352, "took_s": 0.07576727867126465}
+{"t": 1797451838.562942, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451838.5427396, "took_s": 0.020191431045532227}
+{"t": 1797451838.5820136, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451838.5650406, "took_s": 0.016961097717285156}
+{"t": 1797451857.6299684, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451857.6699939, "event": "connect_ok", "took_s": 0.017183780670166016}
+{"t": 1797451857.6790857, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451859.365521, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451859.4108846, "event": "connect_ok", "took_s": 0.018852949142456055}
+{"t": 1797451859.4296155, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451859.4109435, "took_s": 0.01866769790649414}
+{"t": 1797451859.4402227, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451859.430331, "took_s": 0.009887456893920898}
+{"t": 1797451859.4495482, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451859.4409251, "took_s": 0.008618354797363281}
+{"t": 1797451877.8265226, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 1}
+{"t": 1797451877.8865457, "event": "connect_ok", "took_s": 0.028095483779907227}
+{"t": 1797451877.9013252, "event": "injected_crash_after_commit", "n": 50, "inserted": 50}
+{"t": 1797451879.540613, "event": "agent_start", "table": "cloud_records_nouniq", "batch_size": 50, "profile": "default", "crash_after_commit": 0}
+{"t": 1797451879.588208, "event": "connect_ok", "took_s": 0.022144556045532227}
+{"t": 1797451879.6563709, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451879.58829, "took_s": 0.06807637214660645}
+{"t": 1797451879.6687052, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451879.6574476, "took_s": 0.011253118515014648}
+{"t": 1797451879.6806786, "event": "batch_confirmed", "n": 20, "inserted": 20, "already_present": 0, "sent_t": 1797451879.669321, "took_s": 0.0113525390625}
+{"t": 1797451886.2336755, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "usertimeout", "crash_after_commit": 0}
+{"t": 1797451889.9434376, "event": "connect_ok", "took_s": 0.05589461326599121}
+{"t": 1797451889.9793816, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451889.943617, "took_s": 0.03576016426086426}
+{"t": 1797451889.9879699, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451889.9799201, "took_s": 0.008044719696044922}
+{"t": 1797451890.210388, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451890.1899505, "took_s": 0.020424842834472656}
+{"t": 1797451890.4292173, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451890.4141421, "took_s": 0.015065193176269531}
+{"t": 1797451890.6498327, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451890.6321664, "took_s": 0.017656326293945312}
+{"t": 1797451890.8740997, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451890.8528605, "took_s": 0.021228551864624023}
+{"t": 1797451891.0954432, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451891.0790968, "took_s": 0.016335725784301758}
+{"t": 1797451891.319263, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451891.2983017, "took_s": 0.020951271057128906}
+{"t": 1797451891.337934, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451891.3205395, "took_s": 0.017384052276611328}
+{"t": 1797451891.5525355, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451891.5415847, "took_s": 0.010944604873657227}
+{"t": 1797451891.7802107, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451891.7564766, "took_s": 0.023723363876342773}
+{"t": 1797451891.9925714, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451891.9829915, "took_s": 0.009575605392456055}
+{"t": 1797451892.2370355, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451892.1985579, "took_s": 0.03844952583312988}
+{"t": 1797451892.256978, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451892.2413378, "took_s": 0.015633583068847656}
+{"t": 1797451892.4656987, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451892.45876, "took_s": 0.006934404373168945}
+{"t": 1797451892.6773684, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451892.6679661, "took_s": 0.009398460388183594}
+{"t": 1797451892.894972, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451892.8788462, "took_s": 0.01612091064453125}
+{"t": 1797451893.113216, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451893.096951, "took_s": 0.01625657081604004}
+{"t": 1797451893.3308086, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451893.317627, "took_s": 0.013174057006835938}
+{"t": 1797451893.546942, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451893.5348537, "took_s": 0.012080669403076172}
+{"t": 1797451893.7762027, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451893.7514632, "took_s": 0.024728775024414062}
+{"t": 1797451893.9900153, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451893.9792628, "took_s": 0.010747432708740234}
+{"t": 1797451894.2024238, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451894.1912324, "took_s": 0.011185884475708008}
+{"t": 1797451894.4194176, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451894.4037282, "took_s": 0.015627622604370117}
+{"t": 1797451894.4328082, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451894.4200299, "took_s": 0.012773275375366211}
+{"t": 1797451894.6452942, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451894.6342247, "took_s": 0.01106405258178711}
+{"t": 1797451894.8724163, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451894.8465817, "took_s": 0.025829792022705078}
+{"t": 1797451895.084995, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451895.0737, "took_s": 0.011290788650512695}
+{"t": 1797451895.2949042, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451895.2862563, "took_s": 0.008639097213745117}
+{"t": 1797451895.5109499, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451895.4962125, "took_s": 0.014708280563354492}
+{"t": 1797451895.5229955, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451895.5121706, "took_s": 0.010820865631103516}
+{"t": 1797451895.733406, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451895.7244785, "took_s": 0.008923053741455078}
+{"t": 1797451895.971362, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451895.9360528, "took_s": 0.03529787063598633}
+{"t": 1797451896.196196, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451896.176931, "took_s": 0.019260883331298828}
+{"t": 1797451896.4092112, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451896.398384, "took_s": 0.010822772979736328}
+{"t": 1797451896.6257017, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451896.6110787, "took_s": 0.014618873596191406}
+{"t": 1797451896.6441412, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451896.6261451, "took_s": 0.01799178123474121}
+{"t": 1797451896.854615, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451896.8455138, "took_s": 0.009096860885620117}
+{"t": 1797451897.0670695, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451897.0557928, "took_s": 0.011271476745605469}
+{"t": 1797451897.2790637, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451897.2683804, "took_s": 0.010675191879272461}
+{"t": 1797451897.4911242, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451897.4805732, "took_s": 0.010546445846557617}
+{"t": 1797451897.705702, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451897.6932614, "took_s": 0.012436151504516602}
+{"t": 1797451897.917929, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451897.9091244, "took_s": 0.008800268173217773}
+{"t": 1797451898.1325994, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451898.119099, "took_s": 0.013486623764038086}
+{"t": 1797451898.3471222, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451898.3341975, "took_s": 0.012920379638671875}
+{"t": 1797451898.5626242, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451898.5484273, "took_s": 0.014192342758178711}
+{"t": 1797451898.7748501, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451898.7640846, "took_s": 0.010760784149169922}
+{"t": 1797451898.9912765, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451898.9764512, "took_s": 0.014812231063842773}
+{"t": 1797451899.2071545, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451899.195258, "took_s": 0.011892318725585938}
+{"t": 1797451899.4194334, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451899.409355, "took_s": 0.010074138641357422}
+{"t": 1797451899.6451025, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451899.6268382, "took_s": 0.018258094787597656}
+{"t": 1797451899.862933, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451899.8465834, "took_s": 0.01634502410888672}
+{"t": 1797451900.0820034, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451900.064046, "took_s": 0.017952919006347656}
+{"t": 1797451903.7101028, "event": "batch_failed", "stage": "insert", "n": 2, "took_s": 3.4257516860961914, "error": "consuming input failed: could not receive data from server: Connection timed out\nSSL SYSCALL error: Connection timed out"}
+{"t": 1797451907.7181525, "event": "connect_failed", "took_s": 3.007108688354492, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451911.7501252, "event": "connect_failed", "took_s": 3.0311076641082764, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451915.7823958, "event": "connect_failed", "took_s": 3.031409740447998, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451919.814799, "event": "connect_failed", "took_s": 3.0307812690734863, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451923.8472414, "event": "connect_failed", "took_s": 3.0297727584838867, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451927.8783011, "event": "connect_failed", "took_s": 3.0289106369018555, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451931.910125, "event": "connect_failed", "took_s": 3.031059980392456, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451935.9421284, "event": "connect_failed", "took_s": 3.0310914516448975, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451939.9740493, "event": "connect_failed", "took_s": 3.0266125202178955, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451944.0086665, "event": "connect_failed", "took_s": 3.031491994857788, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451948.0380833, "event": "connect_failed", "took_s": 3.028703451156616, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451952.0701423, "event": "connect_failed", "took_s": 3.031262159347534, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451956.1034324, "event": "connect_failed", "took_s": 3.031519651412964, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451960.1343422, "event": "connect_failed", "took_s": 3.028167963027954, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797451962.2591648, "event": "connect_ok", "took_s": 1.124030590057373}
+{"t": 1797451962.3060558, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.2592866, "took_s": 0.046762704849243164}
+{"t": 1797451962.329785, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.311668, "took_s": 0.0181119441986084}
+{"t": 1797451962.3458207, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.330593, "took_s": 0.015221595764160156}
+{"t": 1797451962.3648028, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.3466513, "took_s": 0.018146038055419922}
+{"t": 1797451962.378513, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.3655162, "took_s": 0.012990713119506836}
+{"t": 1797451962.3936093, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.3792725, "took_s": 0.014330387115478516}
+{"t": 1797451962.416188, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.3964305, "took_s": 0.01975226402282715}
+{"t": 1797451962.435124, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.4169774, "took_s": 0.018141508102416992}
+{"t": 1797451962.4492526, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.435914, "took_s": 0.013332843780517578}
+{"t": 1797451962.4690163, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.450041, "took_s": 0.01896953582763672}
+{"t": 1797451962.4856806, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.4700081, "took_s": 0.015666723251342773}
+{"t": 1797451962.498963, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797451962.4863536, "took_s": 0.012603759765625}
+{"t": 1797451962.51591, "event": "batch_confirmed", "n": 24, "inserted": 24, "already_present": 0, "sent_t": 1797451962.4996278, "took_s": 0.016276121139526367}
+{"t": 1797451962.5260584, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451962.516543, "took_s": 0.009510040283203125}
+{"t": 1797451962.7549381, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451962.7308798, "took_s": 0.024048328399658203}
+{"t": 1797451962.9838896, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451962.9628518, "took_s": 0.021030664443969727}
+{"t": 1797451963.202701, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451963.1868873, "took_s": 0.015750885009765625}
+{"t": 1797451963.4294534, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451963.4071965, "took_s": 0.022246122360229492}
+{"t": 1797451963.459864, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451963.432823, "took_s": 0.027025461196899414}
+{"t": 1797451963.6888382, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451963.6653697, "took_s": 0.02345752716064453}
+{"t": 1797451963.9268377, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451963.8929033, "took_s": 0.03392434120178223}
+{"t": 1797451963.953768, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451963.9303272, "took_s": 0.023430824279785156}
+{"t": 1797451964.164637, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451964.1559181, "took_s": 0.008715152740478516}
+{"t": 1797451964.387636, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451964.3673918, "took_s": 0.020235776901245117}
+{"t": 1797451964.605878, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451964.5903099, "took_s": 0.01555490493774414}
+{"t": 1797451964.8392136, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451964.8108935, "took_s": 0.02830982208251953}
+{"t": 1797451964.8665946, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451964.844828, "took_s": 0.021758556365966797}
+{"t": 1797451965.0842621, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451965.0684023, "took_s": 0.01584649085998535}
+{"t": 1797451965.297902, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451965.2892952, "took_s": 0.008603096008300781}
+{"t": 1797451965.5137787, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451965.499021, "took_s": 0.014753103256225586}
+{"t": 1797451965.7256808, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451965.7150233, "took_s": 0.010652542114257812}
+{"t": 1797451965.9401364, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451965.9269052, "took_s": 0.013226747512817383}
+{"t": 1797451966.153017, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451966.1415198, "took_s": 0.01149296760559082}
+{"t": 1797451966.3763504, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451966.3553245, "took_s": 0.02102041244506836}
+{"t": 1797451966.5863855, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451966.57795, "took_s": 0.00843048095703125}
+{"t": 1797451966.817133, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451966.7922208, "took_s": 0.024899005889892578}
+{"t": 1797451967.033122, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451967.023521, "took_s": 0.009595155715942383}
+{"t": 1797451967.2480164, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451967.2347198, "took_s": 0.013289928436279297}
+{"t": 1797451967.4653556, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451967.451385, "took_s": 0.013965606689453125}
+{"t": 1797451967.6771774, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451967.6673896, "took_s": 0.009781837463378906}
+{"t": 1797451967.885938, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451967.878266, "took_s": 0.0076673030853271484}
+{"t": 1797451968.09875, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451968.0882795, "took_s": 0.010464906692504883}
+{"t": 1797451968.3129103, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451968.300257, "took_s": 0.012649059295654297}
+{"t": 1797451968.3237703, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451968.3133502, "took_s": 0.010413885116577148}
+{"t": 1797451968.5421443, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451968.5263977, "took_s": 0.015741586685180664}
+{"t": 1797451968.7625573, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451968.7466984, "took_s": 0.015854358673095703}
+{"t": 1797451968.9819613, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451968.9640567, "took_s": 0.017899274826049805}
+{"t": 1797451969.1968694, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451969.1831205, "took_s": 0.013744115829467773}
+{"t": 1797451969.4090314, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451969.3980281, "took_s": 0.010999202728271484}
+{"t": 1797451969.6257148, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451969.612181, "took_s": 0.013528585433959961}
+{"t": 1797451980.9246242, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "usertimeout", "crash_after_commit": 0}
+{"t": 1797451984.410877, "event": "connect_ok", "took_s": 0.02894735336303711}
+{"t": 1797451984.4215086, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451984.4109392, "took_s": 0.010564804077148438}
+{"t": 1797451984.4323502, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451984.4231722, "took_s": 0.009172677993774414}
+{"t": 1797451984.6522818, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451984.634406, "took_s": 0.01786637306213379}
+{"t": 1797451984.8839736, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451984.8578172, "took_s": 0.026146411895751953}
+{"t": 1797451985.1042783, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451985.0865903, "took_s": 0.017679214477539062}
+{"t": 1797451985.3432171, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451985.3100395, "took_s": 0.033165931701660156}
+{"t": 1797451985.37196, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451985.347035, "took_s": 0.024905681610107422}
+{"t": 1797451985.5855334, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451985.5748515, "took_s": 0.010674715042114258}
+{"t": 1797451985.8105884, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451985.7875993, "took_s": 0.02298140525817871}
+{"t": 1797451986.0324872, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451986.0159135, "took_s": 0.01654982566833496}
+{"t": 1797451986.2646008, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451986.235192, "took_s": 0.029398202896118164}
+{"t": 1797451986.5248258, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451986.4670331, "took_s": 0.05778813362121582}
+{"t": 1797451986.7397208, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451986.7260754, "took_s": 0.013640880584716797}
+{"t": 1797451986.9515834, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451986.9410298, "took_s": 0.010548591613769531}
+{"t": 1797451987.1615849, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451987.1526577, "took_s": 0.008914947509765625}
+{"t": 1797451987.3717716, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451987.363047, "took_s": 0.00872039794921875}
+{"t": 1797451987.596883, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451987.5739734, "took_s": 0.022899627685546875}
+{"t": 1797451987.8251565, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451987.8083696, "took_s": 0.01677703857421875}
+{"t": 1797451987.8418343, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451987.8277311, "took_s": 0.014092683792114258}
+{"t": 1797451988.0531123, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451988.0439544, "took_s": 0.009153366088867188}
+{"t": 1797451988.2680697, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451988.254331, "took_s": 0.013733625411987305}
+{"t": 1797451988.479876, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451988.4692488, "took_s": 0.01062321662902832}
+{"t": 1797451988.7019217, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451988.6822674, "took_s": 0.019643545150756836}
+{"t": 1797451988.9465592, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451988.9100423, "took_s": 0.036505937576293945}
+{"t": 1797451988.9702969, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451988.9510534, "took_s": 0.019237995147705078}
+{"t": 1797451989.2019026, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451989.177421, "took_s": 0.02443671226501465}
+{"t": 1797451989.4507282, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451989.414437, "took_s": 0.03628039360046387}
+{"t": 1797451989.4959557, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451989.4539695, "took_s": 0.04198002815246582}
+{"t": 1797451989.710981, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451989.698495, "took_s": 0.0124664306640625}
+{"t": 1797451989.7218149, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451989.7126048, "took_s": 0.009197473526000977}
+{"t": 1797451989.933909, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451989.9237103, "took_s": 0.010192394256591797}
+{"t": 1797451990.1465316, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451990.135165, "took_s": 0.011361837387084961}
+{"t": 1797451990.3703086, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451990.350881, "took_s": 0.01941704750061035}
+{"t": 1797451990.5856771, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451990.5731623, "took_s": 0.012510538101196289}
+{"t": 1797451990.8118012, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451990.7875588, "took_s": 0.024233341217041016}
+{"t": 1797451991.0319061, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451991.0158503, "took_s": 0.01604914665222168}
+{"t": 1797451991.249084, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451991.2350035, "took_s": 0.014070987701416016}
+{"t": 1797451991.4896038, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451991.4563627, "took_s": 0.03322601318359375}
+{"t": 1797451991.710763, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451991.6939728, "took_s": 0.016785860061645508}
+{"t": 1797451991.7248037, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451991.7112956, "took_s": 0.013502359390258789}
+{"t": 1797451991.9449987, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451991.9307513, "took_s": 0.014241456985473633}
+{"t": 1797451992.1793418, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451992.1476984, "took_s": 0.03163337707519531}
+{"t": 1797451992.395934, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451992.385027, "took_s": 0.010901927947998047}
+{"t": 1797451992.632495, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451992.6009789, "took_s": 0.0314786434173584}
+{"t": 1797451992.6608837, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451992.635383, "took_s": 0.025490522384643555}
+{"t": 1797451992.8917873, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451992.86638, "took_s": 0.025397539138793945}
+{"t": 1797451993.1079888, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451993.0950718, "took_s": 0.012912750244140625}
+{"t": 1797451993.120412, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797451993.1084633, "took_s": 0.011940717697143555}
+{"t": 1797451993.3341596, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451993.3237846, "took_s": 0.010370016098022461}
+{"t": 1797451993.5643063, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451993.5369632, "took_s": 0.027331829071044922}
+{"t": 1797451993.775799, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451993.7681596, "took_s": 0.007627964019775391}
+{"t": 1797451993.9904003, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451993.9777203, "took_s": 0.012675046920776367}
+{"t": 1797451994.2127056, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451994.1939836, "took_s": 0.018717527389526367}
+{"t": 1797451994.4458406, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797451994.421278, "took_s": 0.024558067321777344}
+{"t": 1797451994.6723506, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451994.6482418, "took_s": 0.02407979965209961}
+{"t": 1797451994.902544, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797451994.8744514, "took_s": 0.028087377548217773}
+{"t": 1797451998.5273118, "event": "batch_failed", "stage": "insert", "n": 3, "took_s": 3.4222700595855713, "error": "consuming input failed: could not receive data from server: Connection timed out\nSSL SYSCALL error: Connection timed out"}
+{"t": 1797452002.5661476, "event": "connect_failed", "took_s": 3.03509521484375, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452006.5989635, "event": "connect_failed", "took_s": 3.0320701599121094, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452010.6310422, "event": "connect_failed", "took_s": 3.0310754776000977, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452014.6630063, "event": "connect_failed", "took_s": 3.0296630859375, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452018.6947165, "event": "connect_failed", "took_s": 3.029792308807373, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452022.7262533, "event": "connect_failed", "took_s": 3.0269901752471924, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452026.7581205, "event": "connect_failed", "took_s": 3.0290305614471436, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452030.7914393, "event": "connect_failed", "took_s": 3.0306973457336426, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452034.822422, "event": "connect_failed", "took_s": 3.028968572616577, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452038.854914, "event": "connect_failed", "took_s": 3.0316569805145264, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452042.886102, "event": "connect_failed", "took_s": 3.02805757522583, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452046.918234, "event": "connect_failed", "took_s": 3.0311622619628906, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452050.9510825, "event": "connect_failed", "took_s": 3.030726671218872, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452054.9826727, "event": "connect_failed", "took_s": 3.0279154777526855, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452057.0607781, "event": "connect_ok", "took_s": 1.077340841293335}
+{"t": 1797452057.085312, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.0608428, "took_s": 0.024464130401611328}
+{"t": 1797452057.1069984, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.0870805, "took_s": 0.019896984100341797}
+{"t": 1797452057.1252959, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.107694, "took_s": 0.017597436904907227}
+{"t": 1797452057.1459348, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.1272023, "took_s": 0.018728017807006836}
+{"t": 1797452057.1649237, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.146642, "took_s": 0.01826763153076172}
+{"t": 1797452057.1846192, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.1655636, "took_s": 0.019051313400268555}
+{"t": 1797452057.203357, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.18523, "took_s": 0.017589330673217773}
+{"t": 1797452057.2251942, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.2041314, "took_s": 0.021057844161987305}
+{"t": 1797452057.2475479, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.2269545, "took_s": 0.02058243751525879}
+{"t": 1797452057.2618046, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.2492406, "took_s": 0.01255941390991211}
+{"t": 1797452057.2737882, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.2623441, "took_s": 0.011439085006713867}
+{"t": 1797452057.294087, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452057.27432, "took_s": 0.01975727081298828}
+{"t": 1797452057.311052, "event": "batch_confirmed", "n": 24, "inserted": 24, "already_present": 0, "sent_t": 1797452057.2952535, "took_s": 0.0157930850982666}
+{"t": 1797452057.3258357, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452057.3119795, "took_s": 0.013852357864379883}
+{"t": 1797452057.5378284, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452057.5268729, "took_s": 0.010950565338134766}
+{"t": 1797452057.7510278, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452057.7389925, "took_s": 0.01203012466430664}
+{"t": 1797452057.9602182, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452057.9522648, "took_s": 0.007947683334350586}
+{"t": 1797452058.1746147, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452058.1621919, "took_s": 0.012413978576660156}
+{"t": 1797452058.393758, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452058.3778033, "took_s": 0.015918493270874023}
+{"t": 1797452058.621528, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452058.599437, "took_s": 0.02207016944885254}
+{"t": 1797452058.64013, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452058.6231565, "took_s": 0.016964435577392578}
+{"t": 1797452058.8571026, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452058.8420825, "took_s": 0.015014886856079102}
+{"t": 1797452059.0688415, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452059.058308, "took_s": 0.010528802871704102}
+{"t": 1797452059.288311, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452059.2722864, "took_s": 0.016015291213989258}
+{"t": 1797452059.5006187, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452059.490207, "took_s": 0.010209321975708008}
+{"t": 1797452059.7186081, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452059.7030275, "took_s": 0.015572786331176758}
+{"t": 1797452059.7358155, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452059.7206883, "took_s": 0.015119075775146484}
+{"t": 1797452059.9551666, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452059.9380403, "took_s": 0.017117738723754883}
+{"t": 1797452060.178085, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452060.1588202, "took_s": 0.019254207611083984}
+{"t": 1797452060.3927705, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452060.3803666, "took_s": 0.012398719787597656}
+{"t": 1797452060.6093924, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452060.5940366, "took_s": 0.015351057052612305}
+{"t": 1797452060.6190703, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452060.6099496, "took_s": 0.009116172790527344}
+{"t": 1797452060.8329196, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452060.8207185, "took_s": 0.012192487716674805}
+{"t": 1797452061.042861, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452061.0347648, "took_s": 0.008091449737548828}
+{"t": 1797452061.2575781, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452061.244159, "took_s": 0.013414382934570312}
+{"t": 1797452061.4845548, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452061.4618766, "took_s": 0.02267003059387207}
+{"t": 1797452061.7001162, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452061.687183, "took_s": 0.01292729377746582}
+{"t": 1797452061.9128304, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452061.901279, "took_s": 0.011546850204467773}
+{"t": 1797452061.9242146, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452061.913293, "took_s": 0.010916709899902344}
+{"t": 1797452062.1357703, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452062.1267116, "took_s": 0.009054183959960938}
+{"t": 1797452062.3457167, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452062.3369443, "took_s": 0.008768320083618164}
+{"t": 1797452062.5609396, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452062.5471764, "took_s": 0.013753890991210938}
+{"t": 1797452062.7783854, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452062.7649453, "took_s": 0.013434648513793945}
+{"t": 1797452062.993842, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452062.97949, "took_s": 0.014346837997436523}
+{"t": 1797452063.2059534, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452063.1948977, "took_s": 0.011051177978515625}
+{"t": 1797452063.2137558, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452063.2064176, "took_s": 0.007333993911743164}
+{"t": 1797452063.428247, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452063.4148436, "took_s": 0.013398408889770508}
+{"t": 1797452063.6399202, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452063.629332, "took_s": 0.010557413101196289}
+{"t": 1797452063.848931, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452063.8409624, "took_s": 0.007963895797729492}
+{"t": 1797452064.0718224, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452064.0513282, "took_s": 0.020483970642089844}
+{"t": 1797452064.2848604, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452064.2761831, "took_s": 0.008671998977661133}
+{"t": 1797452074.359612, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "usertimeout", "crash_after_commit": 0}
+{"t": 1797452078.0423973, "event": "connect_ok", "took_s": 0.025486469268798828}
+{"t": 1797452078.058231, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452078.042481, "took_s": 0.015745162963867188}
+{"t": 1797452078.268225, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452078.2596323, "took_s": 0.008588075637817383}
+{"t": 1797452078.478595, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452078.4703524, "took_s": 0.008237361907958984}
+{"t": 1797452078.6897135, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452078.6799326, "took_s": 0.009776115417480469}
+{"t": 1797452078.904042, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452078.8910635, "took_s": 0.01297307014465332}
+{"t": 1797452079.1209176, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452079.1057532, "took_s": 0.015160083770751953}
+{"t": 1797452079.1319928, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452079.121418, "took_s": 0.01056981086730957}
+{"t": 1797452079.341321, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452079.333378, "took_s": 0.007938385009765625}
+{"t": 1797452079.5629597, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452079.5458379, "took_s": 0.017115116119384766}
+{"t": 1797452079.7862177, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452079.7654438, "took_s": 0.02076268196105957}
+{"t": 1797452079.9991245, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452079.9879966, "took_s": 0.011124134063720703}
+{"t": 1797452080.2113767, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452080.2007709, "took_s": 0.01058650016784668}
+{"t": 1797452080.4254756, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452080.4131203, "took_s": 0.012328147888183594}
+{"t": 1797452080.438175, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452080.426282, "took_s": 0.01188802719116211}
+{"t": 1797452080.652603, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452080.6425052, "took_s": 0.010091781616210938}
+{"t": 1797452080.8616385, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452080.853789, "took_s": 0.007845163345336914}
+{"t": 1797452081.0790267, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452081.062857, "took_s": 0.01616525650024414}
+{"t": 1797452081.2910452, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452081.280181, "took_s": 0.01085805892944336}
+{"t": 1797452081.516796, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452081.4956336, "took_s": 0.02115464210510254}
+{"t": 1797452081.7364368, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452081.7216074, "took_s": 0.014824390411376953}
+{"t": 1797452081.9492826, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452081.9383948, "took_s": 0.010882854461669922}
+{"t": 1797452082.1628823, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452082.150628, "took_s": 0.012250423431396484}
+{"t": 1797452082.375796, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452082.3639958, "took_s": 0.011795759201049805}
+{"t": 1797452082.5870228, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452082.5768535, "took_s": 0.010164976119995117}
+{"t": 1797452082.8217661, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452082.7942314, "took_s": 0.02752971649169922}
+{"t": 1797452083.033486, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452083.0228806, "took_s": 0.01060032844543457}
+{"t": 1797452083.2453015, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452083.2347183, "took_s": 0.01057887077331543}
+{"t": 1797452083.460946, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452083.4471042, "took_s": 0.013834714889526367}
+{"t": 1797452083.6761706, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452083.663036, "took_s": 0.013124942779541016}
+{"t": 1797452083.8929198, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452083.878389, "took_s": 0.0140533447265625}
+{"t": 1797452084.1339362, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452084.095416, "took_s": 0.03851056098937988}
+{"t": 1797452084.1645312, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452084.1351523, "took_s": 0.029371976852416992}
+{"t": 1797452084.3834867, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452084.367188, "took_s": 0.016254663467407227}
+{"t": 1797452084.6057637, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452084.5865536, "took_s": 0.01920008659362793}
+{"t": 1797452084.8431802, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452084.8099668, "took_s": 0.033203840255737305}
+{"t": 1797452084.8672724, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452084.846893, "took_s": 0.02036595344543457}
+{"t": 1797452085.079185, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452085.0711122, "took_s": 0.008068084716796875}
+{"t": 1797452085.2983236, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452085.2814329, "took_s": 0.016881465911865234}
+{"t": 1797452085.5212562, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452085.50208, "took_s": 0.01916646957397461}
+{"t": 1797452085.5380726, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452085.522601, "took_s": 0.015461206436157227}
+{"t": 1797452085.7563784, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452085.7409031, "took_s": 0.015465021133422852}
+{"t": 1797452085.9826326, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452085.962067, "took_s": 0.02055501937866211}
+{"t": 1797452086.2028503, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452086.1862564, "took_s": 0.016588687896728516}
+{"t": 1797452086.4316382, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452086.4062538, "took_s": 0.02537250518798828}
+{"t": 1797452086.4603062, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452086.4330974, "took_s": 0.02719879150390625}
+{"t": 1797452086.6808102, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452086.6646268, "took_s": 0.01617288589477539}
+{"t": 1797452086.8943467, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452086.8831654, "took_s": 0.011176824569702148}
+{"t": 1797452087.1131904, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452087.096936, "took_s": 0.016249895095825195}
+{"t": 1797452087.3271344, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452087.3150165, "took_s": 0.012101173400878906}
+{"t": 1797452087.3434258, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452087.3283556, "took_s": 0.015065193176269531}
+{"t": 1797452087.5607553, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452087.5447123, "took_s": 0.01603865623474121}
+{"t": 1797452087.7786674, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452087.762134, "took_s": 0.01652836799621582}
+{"t": 1797452088.0066876, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452087.9800432, "took_s": 0.026639223098754883}
+{"t": 1797452088.2469528, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452088.212921, "took_s": 0.0340268611907959}
+{"t": 1797452088.2757912, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452088.2502325, "took_s": 0.02555251121520996}
+{"t": 1797452088.496857, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452088.4808302, "took_s": 0.0160214900970459}
+{"t": 1797452088.711141, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452088.6980083, "took_s": 0.013128280639648438}
+{"t": 1797452092.3354328, "event": "batch_failed", "stage": "insert", "n": 3, "took_s": 3.4217867851257324, "error": "consuming input failed: could not receive data from server: Connection timed out\nSSL SYSCALL error: Connection timed out"}
+{"t": 1797452096.3921168, "event": "connect_failed", "took_s": 3.054025650024414, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452100.4237192, "event": "connect_failed", "took_s": 3.029547929763794, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452104.4541376, "event": "connect_failed", "took_s": 3.029635190963745, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452108.487029, "event": "connect_failed", "took_s": 3.027254343032837, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452112.518839, "event": "connect_failed", "took_s": 3.028730630874634, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452116.5501733, "event": "connect_failed", "took_s": 3.0304477214813232, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452120.5832615, "event": "connect_failed", "took_s": 3.030897617340088, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452124.6183395, "event": "connect_failed", "took_s": 3.034179449081421, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452128.6464765, "event": "connect_failed", "took_s": 3.0252439975738525, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452132.6784055, "event": "connect_failed", "took_s": 3.0301358699798584, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452136.7120538, "event": "connect_failed", "took_s": 3.032806873321533, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452140.7423363, "event": "connect_failed", "took_s": 3.0279958248138428, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452144.7741036, "event": "connect_failed", "took_s": 3.028667449951172, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452148.8061247, "event": "connect_failed", "took_s": 3.0309720039367676, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452151.9103422, "event": "connect_ok", "took_s": 2.1034045219421387}
+{"t": 1797452151.9303374, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.9103947, "took_s": 0.01993846893310547}
+{"t": 1797452151.9404125, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.931266, "took_s": 0.009141921997070312}
+{"t": 1797452151.9503467, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.9410415, "took_s": 0.009300708770751953}
+{"t": 1797452151.9600294, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.9509432, "took_s": 0.009081125259399414}
+{"t": 1797452151.9693248, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.960545, "took_s": 0.008775711059570312}
+{"t": 1797452151.9792366, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.9699585, "took_s": 0.009273529052734375}
+{"t": 1797452151.9888184, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.9799354, "took_s": 0.008878469467163086}
+{"t": 1797452151.9991558, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.9893289, "took_s": 0.009822607040405273}
+{"t": 1797452152.0090995, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452151.9996862, "took_s": 0.009408235549926758}
+{"t": 1797452152.022421, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452152.010676, "took_s": 0.011740446090698242}
+{"t": 1797452152.031618, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452152.0229445, "took_s": 0.008668899536132812}
+{"t": 1797452152.0417616, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452152.032147, "took_s": 0.009609699249267578}
+{"t": 1797452152.050167, "event": "batch_confirmed", "n": 34, "inserted": 34, "already_present": 0, "sent_t": 1797452152.0422297, "took_s": 0.007932662963867188}
+{"t": 1797452152.259371, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452152.2511759, "took_s": 0.008190631866455078}
+{"t": 1797452152.4675446, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452152.4604867, "took_s": 0.0070536136627197266}
+{"t": 1797452152.6802106, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452152.668774, "took_s": 0.011431694030761719}
+{"t": 1797452152.891146, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452152.8818183, "took_s": 0.009322881698608398}
+{"t": 1797452153.1030598, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452153.0925953, "took_s": 0.010460138320922852}
+{"t": 1797452153.3238332, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452153.305908, "took_s": 0.017919301986694336}
+{"t": 1797452153.3428082, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452153.3244088, "took_s": 0.018394947052001953}
+{"t": 1797452153.562215, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452153.5458727, "took_s": 0.016338348388671875}
+{"t": 1797452153.7768395, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452153.7638628, "took_s": 0.012971639633178711}
+{"t": 1797452153.9945364, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452153.9779775, "took_s": 0.016551733016967773}
+{"t": 1797452154.2081866, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452154.1964948, "took_s": 0.011686325073242188}
+{"t": 1797452154.4279647, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452154.409386, "took_s": 0.01857471466064453}
+{"t": 1797452154.438233, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452154.4284241, "took_s": 0.009801626205444336}
+{"t": 1797452154.6532953, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452154.6409297, "took_s": 0.012361288070678711}
+{"t": 1797452154.862185, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452154.8543975, "took_s": 0.007782459259033203}
+{"t": 1797452155.0725822, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452155.063261, "took_s": 0.00931692123413086}
+{"t": 1797452155.2861576, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452155.2738721, "took_s": 0.012281179428100586}
+{"t": 1797452155.5006263, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452155.4887984, "took_s": 0.011823415756225586}
+{"t": 1797452155.7160296, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452155.7017393, "took_s": 0.014286279678344727}
+{"t": 1797452155.726618, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452155.7166123, "took_s": 0.009993314743041992}
+{"t": 1797452155.9433692, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452155.928233, "took_s": 0.015131473541259766}
+{"t": 1797452156.159269, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452156.1448998, "took_s": 0.014364957809448242}
+{"t": 1797452156.39453, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452156.363108, "took_s": 0.031412601470947266}
+{"t": 1797452156.6082525, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452156.5978794, "took_s": 0.010368108749389648}
+{"t": 1797452156.8208902, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452156.8102322, "took_s": 0.010650157928466797}
+{"t": 1797452156.8311405, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452156.8217201, "took_s": 0.009415149688720703}
+{"t": 1797452157.042557, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452157.0325806, "took_s": 0.009972333908081055}
+{"t": 1797452157.2615068, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452157.2445526, "took_s": 0.016944408416748047}
+{"t": 1797452157.4789867, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452157.4652457, "took_s": 0.013731718063354492}
+{"t": 1797452157.6929717, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452157.680911, "took_s": 0.012056112289428711}
+{"t": 1797452157.904528, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452157.8943543, "took_s": 0.010169267654418945}
+{"t": 1797452167.3828132, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "usertimeout", "crash_after_commit": 0}
+{"t": 1797452171.102716, "event": "connect_ok", "took_s": 0.05384564399719238}
+{"t": 1797452171.1147985, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452171.1027787, "took_s": 0.012015104293823242}
+{"t": 1797452171.3620954, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452171.3170261, "took_s": 0.04505753517150879}
+{"t": 1797452171.395697, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452171.3662, "took_s": 0.029423952102661133}
+{"t": 1797452171.6065333, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452171.5975952, "took_s": 0.00893402099609375}
+{"t": 1797452171.8168054, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452171.8076718, "took_s": 0.009129524230957031}
+{"t": 1797452172.0580587, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452172.0193686, "took_s": 0.038683414459228516}
+{"t": 1797452172.074414, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452172.060191, "took_s": 0.01421809196472168}
+{"t": 1797452172.3121345, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452172.279531, "took_s": 0.0325925350189209}
+{"t": 1797452172.5251236, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452172.5144515, "took_s": 0.01066732406616211}
+{"t": 1797452172.7479894, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452172.7295904, "took_s": 0.018369674682617188}
+{"t": 1797452172.9662936, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452172.9504132, "took_s": 0.015875577926635742}
+{"t": 1797452173.2008407, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452173.1684988, "took_s": 0.03233194351196289}
+{"t": 1797452173.4161017, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452173.4054005, "took_s": 0.010696172714233398}
+{"t": 1797452173.6311946, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452173.6172388, "took_s": 0.013951539993286133}
+{"t": 1797452173.6473994, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452173.6317456, "took_s": 0.015649795532226562}
+{"t": 1797452173.8638632, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452173.8493135, "took_s": 0.014544963836669922}
+{"t": 1797452174.0743675, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452174.0652351, "took_s": 0.009127378463745117}
+{"t": 1797452174.2850454, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452174.2769547, "took_s": 0.008080720901489258}
+{"t": 1797452174.4981096, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452174.4883323, "took_s": 0.00977325439453125}
+{"t": 1797452174.711937, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452174.6992333, "took_s": 0.012698888778686523}
+{"t": 1797452174.9223957, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452174.913035, "took_s": 0.00935673713684082}
+{"t": 1797452175.1497576, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452175.125061, "took_s": 0.024686336517333984}
+{"t": 1797452175.1763651, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452175.1524968, "took_s": 0.023857593536376953}
+{"t": 1797452175.400823, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452175.3819628, "took_s": 0.018849849700927734}
+{"t": 1797452175.610824, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452175.6033003, "took_s": 0.0075190067291259766}
+{"t": 1797452175.8460665, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452175.8129141, "took_s": 0.0331425666809082}
+{"t": 1797452175.8758821, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452175.8487425, "took_s": 0.027129411697387695}
+{"t": 1797452176.0938668, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452176.0785468, "took_s": 0.015315532684326172}
+{"t": 1797452176.305045, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452176.295036, "took_s": 0.010004758834838867}
+{"t": 1797452176.5191705, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452176.5064735, "took_s": 0.012690067291259766}
+{"t": 1797452176.733861, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452176.7210562, "took_s": 0.01279902458190918}
+{"t": 1797452176.7461305, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452176.734707, "took_s": 0.011416435241699219}
+{"t": 1797452176.963984, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452176.949272, "took_s": 0.01470494270324707}
+{"t": 1797452177.185888, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452177.1661828, "took_s": 0.019700288772583008}
+{"t": 1797452177.4018614, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452177.3916965, "took_s": 0.010160684585571289}
+{"t": 1797452177.6253214, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452177.603966, "took_s": 0.021343708038330078}
+{"t": 1797452177.8641222, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452177.8332531, "took_s": 0.03085803985595703}
+{"t": 1797452177.9000628, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452177.8674738, "took_s": 0.0325777530670166}
+{"t": 1797452178.1617532, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452178.1041486, "took_s": 0.057599782943725586}
+{"t": 1797452178.2303064, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452178.1623044, "took_s": 0.06796836853027344}
+{"t": 1797452178.4554923, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452178.43537, "took_s": 0.020060062408447266}
+{"t": 1797452178.4675152, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452178.4561062, "took_s": 0.01140451431274414}
+{"t": 1797452178.6819267, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452178.6698081, "took_s": 0.01210927963256836}
+{"t": 1797452178.9009204, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452178.8847983, "took_s": 0.016117334365844727}
+{"t": 1797452179.114521, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452179.1036165, "took_s": 0.010900259017944336}
+{"t": 1797452179.3532732, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452179.316771, "took_s": 0.03649187088012695}
+{"t": 1797452179.3927877, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452179.357187, "took_s": 0.03558993339538574}
+{"t": 1797452179.612903, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452179.5972252, "took_s": 0.015668392181396484}
+{"t": 1797452179.826682, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452179.8151283, "took_s": 0.011549711227416992}
+{"t": 1797452180.0635161, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452180.0315888, "took_s": 0.03184366226196289}
+{"t": 1797452180.1081398, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452180.0711684, "took_s": 0.03696417808532715}
+{"t": 1797452180.328318, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452180.310097, "took_s": 0.018217086791992188}
+{"t": 1797452180.5458722, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452180.5299666, "took_s": 0.015899658203125}
+{"t": 1797452180.7632465, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452180.748289, "took_s": 0.014953136444091797}
+{"t": 1797452180.9735923, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452180.9644628, "took_s": 0.009125232696533203}
+{"t": 1797452181.1831994, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452181.174752, "took_s": 0.008442401885986328}
+{"t": 1797452184.8063648, "event": "batch_failed", "stage": "insert", "n": 2, "took_s": 3.4210188388824463, "error": "consuming input failed: could not receive data from server: Connection timed out\nSSL SYSCALL error: Connection timed out"}
+{"t": 1797452188.8701875, "event": "connect_failed", "took_s": 3.0628011226654053, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452192.9021046, "event": "connect_failed", "took_s": 3.0311169624328613, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452196.9348214, "event": "connect_failed", "took_s": 3.031949758529663, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452200.9672537, "event": "connect_failed", "took_s": 3.0315394401550293, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452204.9990845, "event": "connect_failed", "took_s": 3.028660297393799, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452209.0309887, "event": "connect_failed", "took_s": 3.0298986434936523, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452213.062149, "event": "connect_failed", "took_s": 3.029080390930176, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452217.0950942, "event": "connect_failed", "took_s": 3.031018018722534, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452221.1274166, "event": "connect_failed", "took_s": 3.030357599258423, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452225.1591656, "event": "connect_failed", "took_s": 3.028548240661621, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452229.1901898, "event": "connect_failed", "took_s": 3.029078245162964, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452233.2232194, "event": "connect_failed", "took_s": 3.0319314002990723, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452237.25514, "event": "connect_failed", "took_s": 3.02982759475708, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452241.286147, "event": "connect_failed", "took_s": 3.0295095443725586, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452243.3574944, "event": "connect_ok", "took_s": 1.0702018737792969}
+{"t": 1797452243.419796, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.357545, "took_s": 0.06224679946899414}
+{"t": 1797452243.4360676, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.420391, "took_s": 0.015671730041503906}
+{"t": 1797452243.4473665, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.4374716, "took_s": 0.009889841079711914}
+{"t": 1797452243.458347, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.4479334, "took_s": 0.01040959358215332}
+{"t": 1797452243.4707854, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.4590402, "took_s": 0.011740922927856445}
+{"t": 1797452243.4811552, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.4713244, "took_s": 0.009826183319091797}
+{"t": 1797452243.4927647, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.4817185, "took_s": 0.011042118072509766}
+{"t": 1797452243.5027308, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.4933012, "took_s": 0.009424924850463867}
+{"t": 1797452243.5140128, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.503337, "took_s": 0.010671854019165039}
+{"t": 1797452243.5240724, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.5145373, "took_s": 0.00953054428100586}
+{"t": 1797452243.5356605, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.5249977, "took_s": 0.010638952255249023}
+{"t": 1797452243.5457597, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452243.5361469, "took_s": 0.009608030319213867}
+{"t": 1797452243.5557373, "event": "batch_confirmed", "n": 24, "inserted": 24, "already_present": 0, "sent_t": 1797452243.5462306, "took_s": 0.009502172470092773}
+{"t": 1797452243.763936, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452243.7568057, "took_s": 0.0071260929107666016}
+{"t": 1797452243.9746277, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452243.9649765, "took_s": 0.009646892547607422}
+{"t": 1797452244.1843305, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452244.1757245, "took_s": 0.008601665496826172}
+{"t": 1797452244.4044805, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452244.3863037, "took_s": 0.018166780471801758}
+{"t": 1797452244.620022, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452244.6070178, "took_s": 0.012993574142456055}
+{"t": 1797452244.8400698, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452244.822964, "took_s": 0.01709580421447754}
+{"t": 1797452244.8571448, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452244.8414104, "took_s": 0.01572418212890625}
+{"t": 1797452245.073857, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452245.0599465, "took_s": 0.013900279998779297}
+{"t": 1797452245.2847579, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452245.2759428, "took_s": 0.008810281753540039}
+{"t": 1797452245.499872, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452245.4870923, "took_s": 0.012768983840942383}
+{"t": 1797452245.7165122, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452245.7033305, "took_s": 0.013171195983886719}
+{"t": 1797452245.938196, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452245.919608, "took_s": 0.018577098846435547}
+{"t": 1797452245.9528227, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452245.9396079, "took_s": 0.013204574584960938}
+{"t": 1797452246.174187, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452246.1557655, "took_s": 0.018410921096801758}
+{"t": 1797452246.3974738, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452246.3827648, "took_s": 0.014699220657348633}
+{"t": 1797452246.6134923, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452246.5999844, "took_s": 0.013498067855834961}
+{"t": 1797452246.8340127, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452246.8163161, "took_s": 0.0176851749420166}
+{"t": 1797452246.8502765, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452246.8353858, "took_s": 0.014879703521728516}
+{"t": 1797452247.0670052, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452247.054055, "took_s": 0.012939929962158203}
+{"t": 1797452247.2820623, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452247.2692487, "took_s": 0.012806892395019531}
+{"t": 1797452247.4980404, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452247.484458, "took_s": 0.01357126235961914}
+{"t": 1797452247.714792, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452247.7009604, "took_s": 0.013821125030517578}
+{"t": 1797452247.924667, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452247.9168048, "took_s": 0.007857322692871094}
+{"t": 1797452248.144606, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452248.1272984, "took_s": 0.017302274703979492}
+{"t": 1797452248.153859, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452248.1452541, "took_s": 0.008599519729614258}
+{"t": 1797452248.3636699, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452248.3551826, "took_s": 0.008481502532958984}
+{"t": 1797452248.5803978, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452248.5657632, "took_s": 0.014623641967773438}
+{"t": 1797452248.796516, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452248.783588, "took_s": 0.012917518615722656}
+{"t": 1797452249.018702, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452248.9995167, "took_s": 0.019121408462524414}
+{"t": 1797452249.2340915, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452249.2214167, "took_s": 0.012668132781982422}
+{"t": 1797452249.2454553, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452249.2348711, "took_s": 0.01057744026184082}
+{"t": 1797452249.462549, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452249.4478307, "took_s": 0.014707565307617188}
+{"t": 1797452249.6835184, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452249.665396, "took_s": 0.018111705780029297}
+{"t": 1797452249.9028337, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452249.8867545, "took_s": 0.016066551208496094}
+{"t": 1797452250.1250381, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452250.106031, "took_s": 0.018996477127075195}
+{"t": 1797452250.3406959, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452250.3303382, "took_s": 0.010351419448852539}
+{"t": 1797452250.5565538, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452250.5429494, "took_s": 0.013593435287475586}
+{"t": 1797452250.7728202, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452250.7593563, "took_s": 0.013452768325805664}
+{"t": 1797452259.782565, "event": "agent_start", "table": "cloud_records", "batch_size": 50, "profile": "usertimeout", "crash_after_commit": 0}
+{"t": 1797452263.267039, "event": "connect_ok", "took_s": 0.03755021095275879}
+{"t": 1797452263.279693, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452263.267138, "took_s": 0.01255035400390625}
+{"t": 1797452263.288754, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452263.2806015, "took_s": 0.008147478103637695}
+{"t": 1797452263.5073252, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452263.4909055, "took_s": 0.016406536102294922}
+{"t": 1797452263.7264748, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452263.7101207, "took_s": 0.016295194625854492}
+{"t": 1797452263.9479852, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452263.9293005, "took_s": 0.01867389678955078}
+{"t": 1797452264.169061, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452264.1509225, "took_s": 0.01812887191772461}
+{"t": 1797452264.3870416, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452264.3715534, "took_s": 0.015482187271118164}
+{"t": 1797452264.3978763, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452264.387835, "took_s": 0.010034799575805664}
+{"t": 1797452264.6157496, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452264.6002991, "took_s": 0.015439748764038086}
+{"t": 1797452264.8347511, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452264.8191056, "took_s": 0.01563262939453125}
+{"t": 1797452265.052338, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452265.0380394, "took_s": 0.014287710189819336}
+{"t": 1797452265.2691815, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452265.2553499, "took_s": 0.013826370239257812}
+{"t": 1797452265.5029454, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452265.4725251, "took_s": 0.030409812927246094}
+{"t": 1797452265.5305097, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452265.5089345, "took_s": 0.02156543731689453}
+{"t": 1797452265.748066, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452265.733402, "took_s": 0.014653205871582031}
+{"t": 1797452265.9659965, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452265.951154, "took_s": 0.014832019805908203}
+{"t": 1797452266.197226, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452266.1690347, "took_s": 0.028181791305541992}
+{"t": 1797452266.213116, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452266.1986969, "took_s": 0.014408111572265625}
+{"t": 1797452266.4359145, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452266.4163895, "took_s": 0.019514799118041992}
+{"t": 1797452266.6531487, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452266.6388812, "took_s": 0.014257431030273438}
+{"t": 1797452266.864948, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452266.8553307, "took_s": 0.009611129760742188}
+{"t": 1797452267.0860713, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452267.0671263, "took_s": 0.01893448829650879}
+{"t": 1797452267.1035917, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452267.087372, "took_s": 0.016209125518798828}
+{"t": 1797452267.3199334, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452267.3082674, "took_s": 0.011660099029541016}
+{"t": 1797452267.5368128, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452267.5222065, "took_s": 0.01459360122680664}
+{"t": 1797452267.7538145, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452267.739612, "took_s": 0.014191389083862305}
+{"t": 1797452267.973339, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452267.9565961, "took_s": 0.01673269271850586}
+{"t": 1797452268.1905487, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452268.177416, "took_s": 0.013126611709594727}
+{"t": 1797452268.4128761, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452268.3929286, "took_s": 0.019936084747314453}
+{"t": 1797452268.6289515, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452268.615008, "took_s": 0.013936758041381836}
+{"t": 1797452268.8407009, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452268.8323367, "took_s": 0.008359432220458984}
+{"t": 1797452269.0538373, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452269.0418572, "took_s": 0.011975765228271484}
+{"t": 1797452269.2655287, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452269.2549186, "took_s": 0.010605812072753906}
+{"t": 1797452269.4799023, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452269.4667964, "took_s": 0.01309823989868164}
+{"t": 1797452269.4921463, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452269.480912, "took_s": 0.011226177215576172}
+{"t": 1797452269.7091353, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452269.6948094, "took_s": 0.014315605163574219}
+{"t": 1797452269.9271348, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452269.9119513, "took_s": 0.015172481536865234}
+{"t": 1797452270.1475873, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452270.1299725, "took_s": 0.017604589462280273}
+{"t": 1797452270.3579125, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452270.3496928, "took_s": 0.008215904235839844}
+{"t": 1797452270.5800786, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452270.560214, "took_s": 0.019854068756103516}
+{"t": 1797452270.5950449, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452270.5813792, "took_s": 0.013655662536621094}
+{"t": 1797452270.8119197, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452270.7978263, "took_s": 0.01408243179321289}
+{"t": 1797452271.0330455, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452271.014816, "took_s": 0.018218517303466797}
+{"t": 1797452271.2511785, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452271.2358644, "took_s": 0.01530313491821289}
+{"t": 1797452271.4711325, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452271.4550369, "took_s": 0.016085147857666016}
+{"t": 1797452271.6914024, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452271.675124, "took_s": 0.016268014907836914}
+{"t": 1797452271.7064164, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452271.6928432, "took_s": 0.013562917709350586}
+{"t": 1797452271.9164774, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452271.9085655, "took_s": 0.007907629013061523}
+{"t": 1797452272.1344907, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452272.119208, "took_s": 0.015272140502929688}
+{"t": 1797452272.34487, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452272.3368669, "took_s": 0.007999181747436523}
+{"t": 1797452272.5611072, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452272.5469413, "took_s": 0.014155149459838867}
+{"t": 1797452272.781545, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452272.764017, "took_s": 0.0175173282623291}
+{"t": 1797452272.7988186, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452272.782971, "took_s": 0.015837430953979492}
+{"t": 1797452273.0143607, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452273.0010543, "took_s": 0.013301610946655273}
+{"t": 1797452273.2398174, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452273.21554, "took_s": 0.024272680282592773}
+{"t": 1797452273.4484117, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452273.4410255, "took_s": 0.007380962371826172}
+{"t": 1797452277.0785666, "event": "batch_failed", "stage": "insert", "n": 2, "took_s": 3.4276726245880127, "error": "consuming input failed: could not receive data from server: Connection timed out\nSSL SYSCALL error: Connection timed out"}
+{"t": 1797452281.0950155, "event": "connect_failed", "took_s": 3.014110565185547, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452285.127103, "event": "connect_failed", "took_s": 3.030097246170044, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452289.159928, "event": "connect_failed", "took_s": 3.029144525527954, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452293.190214, "event": "connect_failed", "took_s": 3.0282535552978516, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452297.223142, "event": "connect_failed", "took_s": 3.0316526889801025, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452301.2550724, "event": "connect_failed", "took_s": 3.0307154655456543, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452305.2862885, "event": "connect_failed", "took_s": 3.029256582260132, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452309.3181877, "event": "connect_failed", "took_s": 3.030805826187134, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452313.3503234, "event": "connect_failed", "took_s": 3.030233860015869, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452317.382278, "event": "connect_failed", "took_s": 3.03098201751709, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452321.4140844, "event": "connect_failed", "took_s": 3.03086256980896, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452325.4469378, "event": "connect_failed", "took_s": 3.031970739364624, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452329.4791245, "event": "connect_failed", "took_s": 3.030763626098633, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452333.5110688, "event": "connect_failed", "took_s": 3.0293655395507812, "error": "connection failed: connection to server at \"10.10.0.20\", port 5432 failed: server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request."}
+{"t": 1797452335.6046388, "event": "connect_ok", "took_s": 1.0926513671875}
+{"t": 1797452335.6198835, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.6047194, "took_s": 0.01515960693359375}
+{"t": 1797452335.6302757, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.6205244, "took_s": 0.00974726676940918}
+{"t": 1797452335.6396186, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.6309733, "took_s": 0.008640766143798828}
+{"t": 1797452335.6498997, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.6401181, "took_s": 0.009772300720214844}
+{"t": 1797452335.6722734, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.6513822, "took_s": 0.020880699157714844}
+{"t": 1797452335.688293, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.6741621, "took_s": 0.01412510871887207}
+{"t": 1797452335.7032528, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.6891038, "took_s": 0.014143943786621094}
+{"t": 1797452335.7152464, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.7040029, "took_s": 0.011232614517211914}
+{"t": 1797452335.7381778, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.7171023, "took_s": 0.021065235137939453}
+{"t": 1797452335.7548192, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.74009, "took_s": 0.01472330093383789}
+{"t": 1797452335.7678463, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.755587, "took_s": 0.012253522872924805}
+{"t": 1797452335.7828143, "event": "batch_confirmed", "n": 50, "inserted": 50, "already_present": 0, "sent_t": 1797452335.7687788, "took_s": 0.014029502868652344}
+{"t": 1797452335.7941115, "event": "batch_confirmed", "n": 24, "inserted": 24, "already_present": 0, "sent_t": 1797452335.7835298, "took_s": 0.010575294494628906}
+{"t": 1797452336.0132961, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452335.9961538, "took_s": 0.017131567001342773}
+{"t": 1797452336.231848, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452336.2161386, "took_s": 0.015697956085205078}
+{"t": 1797452336.441494, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452336.433981, "took_s": 0.007508516311645508}
+{"t": 1797452336.6572556, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452336.6435664, "took_s": 0.013679027557373047}
+{"t": 1797452336.8820202, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452336.8601353, "took_s": 0.021873950958251953}
+{"t": 1797452336.8963847, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452336.8833838, "took_s": 0.012990474700927734}
+{"t": 1797452337.1200678, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452337.0997667, "took_s": 0.020290851593017578}
+{"t": 1797452337.3336155, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452337.324602, "took_s": 0.009008646011352539}
+{"t": 1797452337.5508475, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452337.5358522, "took_s": 0.014985084533691406}
+{"t": 1797452337.7676163, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452337.7539904, "took_s": 0.013615131378173828}
+{"t": 1797452337.9875956, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452337.9730597, "took_s": 0.014525413513183594}
+{"t": 1797452338.0041227, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452337.9889207, "took_s": 0.015192508697509766}
+{"t": 1797452338.2169075, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452338.2065032, "took_s": 0.010396957397460938}
+{"t": 1797452338.4383028, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452338.4201596, "took_s": 0.018136024475097656}
+{"t": 1797452338.6558785, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452338.6407685, "took_s": 0.015099525451660156}
+{"t": 1797452338.8798606, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452338.8587847, "took_s": 0.021065473556518555}
+{"t": 1797452338.8955152, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452338.881317, "took_s": 0.014186620712280273}
+{"t": 1797452339.1132288, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452339.098382, "took_s": 0.014836788177490234}
+{"t": 1797452339.3226905, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452339.3151987, "took_s": 0.007487297058105469}
+{"t": 1797452339.5405703, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452339.5259705, "took_s": 0.01458883285522461}
+{"t": 1797452339.7592528, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452339.7434893, "took_s": 0.01575303077697754}
+{"t": 1797452339.9775348, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452339.962331, "took_s": 0.015193462371826172}
+{"t": 1797452340.1920881, "event": "batch_confirmed", "n": 3, "inserted": 3, "already_present": 0, "sent_t": 1797452340.1803727, "took_s": 0.011710643768310547}
+{"t": 1797452340.4006295, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452340.3931904, "took_s": 0.007433891296386719}
+{"t": 1797452340.6171508, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452340.6028702, "took_s": 0.014269590377807617}
+{"t": 1797452340.8493578, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452340.8218057, "took_s": 0.0275421142578125}
+{"t": 1797452341.0671299, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452341.0539134, "took_s": 0.013205766677856445}
+{"t": 1797452341.2959304, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452341.2712953, "took_s": 0.02462482452392578}
+{"t": 1797452341.3182874, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452341.2982357, "took_s": 0.020041465759277344}
+{"t": 1797452341.5381465, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452341.5229623, "took_s": 0.015173196792602539}
+{"t": 1797452341.755158, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452341.7411957, "took_s": 0.013951778411865234}
+{"t": 1797452341.9720552, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452341.9579856, "took_s": 0.014059066772460938}
+{"t": 1797452342.186091, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452342.1752708, "took_s": 0.010814428329467773}
+{"t": 1797452342.1956744, "event": "batch_confirmed", "n": 1, "inserted": 1, "already_present": 0, "sent_t": 1797452342.1867595, "took_s": 0.008878469467163086}
+{"t": 1797452342.4043424, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452342.3969896, "took_s": 0.007348299026489258}
+{"t": 1797452342.6208901, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452342.606515, "took_s": 0.014364480972290039}
+{"t": 1797452342.8392518, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452342.8236063, "took_s": 0.015634775161743164}
+{"t": 1797452343.055889, "event": "batch_confirmed", "n": 2, "inserted": 2, "already_present": 0, "sent_t": 1797452343.042027, "took_s": 0.01385188102722168}

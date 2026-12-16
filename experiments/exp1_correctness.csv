@@ -89,3 +89,8 @@ e1-12102054-087-reject-tuned-60s-r5,cloud_records,800,0,0,800,800,0,0,0,111,1,60
 e1-12102054-088-reject-tuned-20s-r3,cloud_records,400,0,0,400,400,0,0,0,102,1,20,True,1796959725.1621983
 e1-12102054-089-drop-default-20s-r4,cloud_records,400,0,0,400,400,0,0,0,77,0,0,True,1796959777.6256602
 e1-12102054-090-reject-default-60s-r1,cloud_records,800,0,0,800,800,0,0,0,109,1,60,True,1796959869.6771102
+e1-abl-001-drop-usertimeout-60s-r1,cloud_records,800,0,0,800,800,0,0,0,103,1,14,True,1797451973.295288
+e1-abl-002-drop-usertimeout-60s-r5,cloud_records,800,0,0,800,800,0,0,0,107,1,14,True,1797452065.855748
+e1-abl-003-drop-usertimeout-60s-r2,cloud_records,800,0,0,800,800,0,0,0,101,1,14,True,1797452159.7226577
+e1-abl-004-drop-usertimeout-60s-r4,cloud_records,800,0,0,800,800,0,0,0,107,1,14,True,1797452252.3421404
+e1-abl-005-drop-usertimeout-60s-r3,cloud_records,800,0,0,800,800,0,0,0,107,1,14,True,1797452344.478277
