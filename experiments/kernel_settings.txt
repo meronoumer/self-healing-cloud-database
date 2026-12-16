@@ -1,0 +1,4 @@
+7.0.0-48-generic
+net.ipv4.tcp_retries2 = 15
+10.10.0.20 dev enp7s0 src 10.10.0.10 uid 1000 
+    cache 
