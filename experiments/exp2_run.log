@@ -1,0 +1,22 @@
+20 trials; results -> experiments/exp2_results.csv
+[1/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 21s
+[2/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 20s
+[3/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 20s
+[4/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 21s
+[5/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 20s
+[6/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 20s
+[7/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 21s
+[8/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 20s
+[9/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 20s
+[10/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 21s
+[11/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 21s
+[12/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 20s
+[13/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 21s
+[14/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 21s
+[15/20] cloud_records         crash=True batch=50 | lost 0 dup 0 resends 50 | 21s
+[16/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 22s
+[17/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 20s
+[18/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 20s
+[19/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 21s
+[20/20] cloud_records_nouniq  crash=True batch=50 | lost 0 dup 50 resends 0 | 21s
+done

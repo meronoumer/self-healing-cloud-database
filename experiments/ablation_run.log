@@ -1,0 +1,7 @@
+5 trials; results -> experiments/ablation_results.csv
+[1/5] drop   usertimeout outage  60s | noticed   3.6s stall    0.5s catch-up    0.7s | lost 0 dup 0 | 90s
+[2/5] drop   usertimeout outage  60s | noticed   3.5s stall    0.3s catch-up    0.6s | lost 0 dup 0 | 88s
+[3/5] drop   usertimeout outage  60s | noticed   3.5s stall    1.0s catch-up    1.1s | lost 0 dup 0 | 89s
+[4/5] drop   usertimeout outage  60s | noticed   3.5s stall    1.0s catch-up    1.1s | lost 0 dup 0 | 88s
+[5/5] drop   usertimeout outage  60s | noticed   3.6s stall    0.9s catch-up    1.1s | lost 0 dup 0 | 87s
+done
