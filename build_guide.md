@@ -249,7 +249,7 @@ Retry `virsh -c qemu:///system list --all`. The manager needs permission to quer
 3. Choose **Create a new virtual machine** and select **Local install media (ISO image)**.
 4. Select the ISO you downloaded. Choose Linux/Ubuntu if prompted.
 5. Allocate **2 CPUs, 2 GB memory, and a 20 GB disk** as a starting point, subject to the host resource check.
-6. Name the VM `pg-lab` and use the default libvirt NAT network. Do not configure bridged/public networking.
+6. Name the VM `pg-recovery-test` (the guest name this project's code and runbook assume throughout) and use the default libvirt NAT network. Do not configure bridged/public networking.
 7. Complete the Ubuntu Server installation. Create a normal user and record the VM username/password somewhere private.
 8. In the VM, install PostgreSQL and the QEMU guest agent:
 
@@ -269,13 +269,13 @@ sudo systemctl status postgresql --no-pager
 10. On the host, check that libvirt sees the VM and its IP:
 
 ```bash
-virsh -c qemu:///system domstate pg-lab
-virsh -c qemu:///system domifaddr pg-lab
+virsh -c qemu:///system domstate pg-recovery-test
+virsh -c qemu:///system domifaddr pg-recovery-test
 ```
 
 Write down the VM IP. If `domifaddr` has no address yet, confirm the guest agent is running and use `ip -4 addr` in the VM console.
 
-**Deliverable:** `notes/environment.md` contains host output, VM name, guest IP, allocated RAM/CPUs/disk, and the PostgreSQL status. **Exit check:** `virsh domstate pg-lab` reports `running`, and PostgreSQL is active in the guest.
+**Deliverable:** `notes/environment.md` contains host output, VM name, guest IP, allocated RAM/CPUs/disk, and the PostgreSQL status. **Exit check:** `virsh domstate pg-recovery-test` reports `running`, and PostgreSQL is active in the guest.
 
 Before proceeding, reboot the VM normally once and check that it gets the same IP address. The manager and workload use that IP. If it changes, configure a DHCP reservation in libvirt before collecting experiment results.
 
@@ -366,8 +366,8 @@ The manager is a host-side Python loop. It should do these steps in order:
 1. Attempt a short-timeout PostgreSQL connection and execute `SELECT 1`.
 2. If that works, record `HEALTHY`, clear the failure counter, wait one second, and check again.
 3. If it fails, increment a consecutive-failure counter. Do nothing until three checks have failed.
-4. At three failures, record `SUSPECT` and run `virsh -c qemu:///system domstate pg-lab`.
-5. For the core VM-stop test, if libvirt says the domain is stopped, record `RECOVERING` and run `virsh -c qemu:///system start pg-lab`.
+4. At three failures, record `SUSPECT` and run `virsh -c qemu:///system domstate pg-recovery-test`.
+5. For the core VM-stop test, if libvirt says the domain is stopped, record `RECOVERING` and run `virsh -c qemu:///system start pg-recovery-test`.
 6. Keep probing PostgreSQL once a second. When `SELECT 1` succeeds, record `HEALTHY` and the recovery timestamp.
 7. If the VM is still running while PostgreSQL fails, log `DB_UNREACHABLE_VM_RUNNING` and do not loop-start the VM. Recovering a crashed PostgreSQL process inside a live guest requires a separate command path (for example, SSH or the QEMU guest agent); add it only after VM-stop recovery works.
 
@@ -486,7 +486,7 @@ from pathlib import Path
 import psycopg
 
 dsn = os.environ["DATABASE_URL"]
-vm_name = os.environ.get("VM_NAME", "pg-lab")
+vm_name = os.environ.get("VM_NAME", "pg-recovery-test")
 log_path = Path("experiments/manager.jsonl")
 log_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -579,11 +579,11 @@ Run it in a terminal on the host:
 
 ```bash
 source .venv/bin/activate
-export VM_NAME=pg-lab
+export VM_NAME=pg-recovery-test
 python recovery/manager.py
 ```
 
-Before adding a fault, verify it logs successful probes and can run `virsh domstate pg-lab` without `sudo`. Then start the workload in a second terminal and use a third terminal to force-stop the disposable VM. In a manual practice run, keep the manager stopped and restart the VM by hand; in the automated run, leave the manager running and let it issue `virsh start`.
+Before adding a fault, verify it logs successful probes and can run `virsh domstate pg-recovery-test` without `sudo`. Then start the workload in a second terminal and use a third terminal to force-stop the disposable VM. In a manual practice run, keep the manager stopped and restart the VM by hand; in the automated run, leave the manager running and let it issue `virsh start`.
 
 **Important:** this is starter code for the core controlled experiment, not a production service. Add validation, configuration files, graceful shutdown, and more robust error handling after it works. Do not run the force-stop test against any VM that contains data you care about.
 
@@ -593,7 +593,7 @@ Before adding a fault, verify it logs successful probes and can run `virsh domst
 2. Clear or create a new run-specific acknowledgement log. Use a unique run ID.
 3. Start the recovery manager in terminal 1.
 4. Start the workload client in terminal 2; let it write for at least 15 seconds.
-5. In terminal 3, run `date --iso-8601=ns` and then `virsh -c qemu:///system destroy pg-lab`. This force-stops the disposable VM; it does not delete its virtual disk. Expect the client to see failed requests while the VM is off.
+5. In terminal 3, run `date --iso-8601=ns` and then `virsh -c qemu:///system destroy pg-recovery-test`. This force-stops the disposable VM; it does not delete its virtual disk. Expect the client to see failed requests while the VM is off.
 6. Watch the manager log. It should detect the outage and issue the VM start command. Wait until the client is successfully writing again.
 7. Stop the workload cleanly with Ctrl+C. Run the verifier and save all three logs under the run ID.
 8. Add one summary row to `experiments/results.csv` with `run_id`, failure type, injection timestamp, detection time, first-success timestamp, downtime, acknowledged count, missing-acknowledged count, and notes.
