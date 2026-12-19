@@ -1,2 +1,4 @@
 infra/env.sh
 __pycache__/
+.venv/
+*~

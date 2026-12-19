@@ -1,0 +1,6 @@
+# Laptop-side Python packages (install inside .venv):
+#   python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# The edge VM only needs psycopg for sync_agent.py:  sudo apt install python3-psycopg
+psycopg[binary]>=3.1
+pandas>=2.0
+matplotlib>=3.7

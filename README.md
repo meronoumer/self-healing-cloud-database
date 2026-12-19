@@ -55,7 +55,7 @@ Further documentation:
 | Confirmed writes | 1,766 |
 | Confirmed writes lost | **0** |
 | Median client-visible outage | **25.9 s** (range 23.2 to 31.2 s) |
-| Share of outage spent booting the VM and starting PostgreSQL | about 71% (17 to 19 s) |
+| Share of outage spent booting the VM and starting PostgreSQL | about 71% (median 18.1 s, range 16.3 to 22.6 s) |
 | Detection time (3 failed probes) | about 6.5 s or 8.8 s (two clusters) |
 
 ![Part 1 outage breakdown](experiments/figures/1_outage_breakdown.png)
@@ -93,7 +93,7 @@ restored, so the connection stayed stuck for about **44.5 s** after the restore.
 ### Ablation: which setting fixes it
 
 With **only** `tcp_user_timeout=3000` set (5 trials, `drop`, 60 s): outage noticed
-after about 3.5 s, median stall **0.9 s** (range 0.3 to 1.0), 0 lost, 0 duplicates.
+after about 3.5 s, median stall **0.9 s** (range 0.35 to 1.0), 0 lost, 0 duplicates.
 That one setting is enough.
 
 ### Experiment 2: forced resend at the worst moment (20 trials)
@@ -204,11 +204,12 @@ every outage. Only the edge-to-cloud link on the isolated `wan` network is broke
 
 | Component | Details |
 |---|---|
-| Host | Dell Latitude 7380, Intel Core i5-7300U (2 cores), 14 GB RAM, Ubuntu Linux |
+| Host | Dell Latitude 7380, Intel Core i5-7300U (2 CPUs), 14 GB RAM, Ubuntu Linux (release not recorded) |
 | Virtualization | KVM/QEMU managed with libvirt (`qemu:///system`) |
 | VM disks | qcow2, default (writeback) cache |
-| Guest OS | Ubuntu Server, Linux kernel 7.0 |
-| Database | PostgreSQL with `fsync=on`, `synchronous_commit=on` (defaults) |
+| Guest OS | Ubuntu Server, Linux kernel 7.0.0-48-generic |
+| VM vCPUs / memory | not recorded (the laptop was returned before `virsh dominfo` was captured) |
+| Database | PostgreSQL with `fsync=on`, `synchronous_commit=on`, `full_page_writes=on` (defaults; version not recorded) |
 | Edge VM | `pg-recovery-test`: 192.168.122.92 (NAT), 10.10.0.10 (wan) |
 | Cloud VM | `pg-cloud`: 10.10.0.20 (wan), created by cloning the edge VM |
 | Guest TCP settings | `net.ipv4.tcp_retries2 = 15`, no custom minimum RTO on the route |
@@ -278,6 +279,10 @@ keys (`ssh-copy-id meron@192.168.122.92`, `ssh-copy-id meron@10.10.0.20`). On th
 cloud VM, the SSH user needs passwordless `sudo` for `iptables`, which `cut.sh` uses.
 
 ### 4. Create the tables
+
+The schema files were reconstructed from the code after the original testbed was
+returned (see the comment at the top of each file); they match every column and key
+the scripts use.
 
 ```bash
 psql "host=192.168.122.92 dbname=failure_lab user=lab" -f infra/schema_edge.sql
